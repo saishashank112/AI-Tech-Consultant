@@ -91,7 +91,7 @@ dev.mjs                         one-command launcher
 
 | Component | Command from its directory |
 |---|---|
-| Knowledge Brain and Meeting Consultant | `..venv\Scripts\python.exe -m pytest -q` and `uvx ruff check app tests` |
+| Knowledge Brain and Meeting Consultant | `.\.venv\Scripts\python.exe -m pytest -q` and `uvx ruff check app tests` |
 | Inbox Agent | `npm test` and `npm run typecheck` |
 | Frontend | `npm run build` and `npm test` with services running. See [browser fixture setup](frontend/README.md#verify) for isolated writable tests. |
 
