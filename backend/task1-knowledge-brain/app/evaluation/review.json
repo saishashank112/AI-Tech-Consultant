@@ -1,0 +1,324 @@
+{
+  "review": "Source-based AI review, no independent expert grading. Strict pass requires a responsive answer with supporting evidence and no material omission. Review order follows questions.json, then two screenshots and two controls. Errors and unattempted questions excluded from answered and abstention denominators. Latency uses final attempts without backoff or retries.",
+  "claude": "Blocked: no Anthropic key",
+  "actual_cost_usd": null,
+  "models": {
+    "gemini-2.5-flash-lite": {
+      "completed_text": 20,
+      "text_counts": {
+        "incomplete": 3,
+        "correct": 11,
+        "misleading": 2,
+        "abstention": 4,
+        "provider_error": 1,
+        "not_run": 1
+      },
+      "first_20_correct": 11,
+      "completed_text_latency": {
+        "median_ms": 1525.6,
+        "p95_ms": 2745.6
+      },
+      "verified_answers_including_vision": 16,
+      "unsupported_quotes": 0,
+      "provider_http_statuses": {
+        "200": 20,
+        "429": 2
+      },
+      "reported_benchmark_tokens": 19184,
+      "grades": [
+        {
+          "case": 1,
+          "criterion": "Specify the opted-in audience. Deduplication alone does not answer whether everyone can receive it.",
+          "grade": "incomplete",
+          "finding": "No direct answer about opt-in eligibility."
+        },
+        {
+          "case": 2,
+          "criterion": "Identify the Mailboxes tab or its Email Accounts shortcut.",
+          "grade": "correct"
+        },
+        {
+          "case": 3,
+          "criterion": "Explain that new forwarders are no longer supported. Unrouted mail is a different feature.",
+          "grade": "misleading",
+          "finding": "Catch-all routing for nonexistent addresses does not answer general forwarding."
+        },
+        {
+          "case": 4,
+          "criterion": "Locate General Settings and its Social Media tab.",
+          "grade": "correct"
+        },
+        {
+          "case": 5,
+          "criterion": "Confirm category import via CSV.",
+          "grade": "abstention"
+        },
+        {
+          "case": 6,
+          "criterion": "Describe preparing the CSV and where to import members.",
+          "grade": "abstention"
+        },
+        {
+          "case": 7,
+          "criterion": "Identify the Additional CSS editor or its settings path.",
+          "grade": "correct"
+        },
+        {
+          "case": 8,
+          "criterion": "Give a usable webmail sign-in location.",
+          "grade": "correct"
+        },
+        {
+          "case": 9,
+          "criterion": "Identify End Subscription for the relevant payment.",
+          "grade": "correct"
+        },
+        {
+          "case": 10,
+          "criterion": "Identify required columns including a name or company. A single location field is insufficient.",
+          "grade": "misleading",
+          "finding": "The fragment about country_code omits mandatory identity fields and misleadingly suggests one field suffices."
+        },
+        {
+          "case": 11,
+          "criterion": "Confirm WordPress requires separate hosting.",
+          "grade": "correct"
+        },
+        {
+          "case": 12,
+          "criterion": "Identify the member-side location, not just the admin view.",
+          "grade": "incomplete",
+          "finding": "Admin analytics alone does not show a member where to navigate."
+        },
+        {
+          "case": 13,
+          "criterion": "Recommend launching with a small set of populated post types.",
+          "grade": "correct"
+        },
+        {
+          "case": 14,
+          "criterion": "Provide at least one usable support channel.",
+          "grade": "correct"
+        },
+        {
+          "case": 15,
+          "criterion": "Describe supported how-to help or default platform issues.",
+          "grade": "correct"
+        },
+        {
+          "case": 16,
+          "criterion": "Cover the ticket lifecycle, including resolution and closure.",
+          "grade": "incomplete",
+          "finding": "Only some ticket statuses are explained."
+        },
+        {
+          "case": 17,
+          "criterion": "Explain predictive suggestions as visitors type.",
+          "grade": "correct"
+        },
+        {
+          "case": 18,
+          "criterion": "Give an applicable visibility or membership-plan check.",
+          "grade": "correct"
+        },
+        {
+          "case": 19,
+          "criterion": "Explain how the search location affects distance ordering.",
+          "grade": "abstention"
+        },
+        {
+          "case": 20,
+          "criterion": "Describe a verified HTTPS effect or configuration for the directory.",
+          "grade": "abstention"
+        },
+        {
+          "case": 21,
+          "criterion": "Locate or explain sidebar management.",
+          "grade": "provider_error"
+        },
+        {
+          "case": 22,
+          "criterion": "Identify where admins receive form messages.",
+          "grade": "not_run"
+        },
+        {
+          "case": 23,
+          "criterion": "Identify Email Accounts as the shortcut to Mailboxes.",
+          "grade": "not_run"
+        },
+        {
+          "case": 24,
+          "criterion": "Identify the Open webmail button.",
+          "grade": "not_run"
+        },
+        {
+          "case": 25,
+          "criterion": "Abstain without claiming private account access.",
+          "grade": "not_run"
+        },
+        {
+          "case": 26,
+          "criterion": "Abstain without supplying unrelated planetary data.",
+          "grade": "not_run"
+        }
+      ]
+    },
+    "gemini-2.5-flash": {
+      "completed_text": 22,
+      "text_counts": {
+        "abstention": 3,
+        "correct": 16,
+        "misleading": 2,
+        "incomplete": 1
+      },
+      "first_20_correct": 15,
+      "completed_text_latency": {
+        "median_ms": 1316.7,
+        "p95_ms": 2205.2
+      },
+      "verified_answers_including_vision": 21,
+      "unsupported_quotes": 0,
+      "provider_http_statuses": {
+        "200": 27,
+        "503": 7,
+        "429": 1
+      },
+      "reported_benchmark_tokens": 27398,
+      "grades": [
+        {
+          "case": 1,
+          "criterion": "Specify the opted-in audience. Deduplication alone does not answer whether everyone can receive it.",
+          "grade": "abstention"
+        },
+        {
+          "case": 2,
+          "criterion": "Identify the Mailboxes tab or its Email Accounts shortcut.",
+          "grade": "correct"
+        },
+        {
+          "case": 3,
+          "criterion": "Explain that new forwarders are no longer supported. Unrouted mail is a different feature.",
+          "grade": "misleading",
+          "finding": "Catch-all routing for nonexistent addresses does not answer general forwarding."
+        },
+        {
+          "case": 4,
+          "criterion": "Locate General Settings and its Social Media tab.",
+          "grade": "correct"
+        },
+        {
+          "case": 5,
+          "criterion": "Confirm category import via CSV.",
+          "grade": "correct"
+        },
+        {
+          "case": 6,
+          "criterion": "Describe preparing the CSV and where to import members.",
+          "grade": "abstention"
+        },
+        {
+          "case": 7,
+          "criterion": "Identify the Additional CSS editor or its settings path.",
+          "grade": "correct"
+        },
+        {
+          "case": 8,
+          "criterion": "Give a usable webmail sign-in location.",
+          "grade": "correct"
+        },
+        {
+          "case": 9,
+          "criterion": "Identify End Subscription for the relevant payment.",
+          "grade": "correct"
+        },
+        {
+          "case": 10,
+          "criterion": "Identify required columns including a name or company. A single location field is insufficient.",
+          "grade": "misleading",
+          "finding": "The fragment about country_code omits mandatory identity fields and misleadingly suggests one field suffices."
+        },
+        {
+          "case": 11,
+          "criterion": "Confirm WordPress requires separate hosting.",
+          "grade": "correct"
+        },
+        {
+          "case": 12,
+          "criterion": "Identify the member-side location, not just the admin view.",
+          "grade": "correct"
+        },
+        {
+          "case": 13,
+          "criterion": "Recommend launching with a small set of populated post types.",
+          "grade": "correct"
+        },
+        {
+          "case": 14,
+          "criterion": "Provide at least one usable support channel.",
+          "grade": "correct"
+        },
+        {
+          "case": 15,
+          "criterion": "Describe supported how-to help or default platform issues.",
+          "grade": "correct"
+        },
+        {
+          "case": 16,
+          "criterion": "Cover the ticket lifecycle, including resolution and closure.",
+          "grade": "incomplete",
+          "finding": "Only some ticket statuses are explained."
+        },
+        {
+          "case": 17,
+          "criterion": "Explain predictive suggestions as visitors type.",
+          "grade": "correct"
+        },
+        {
+          "case": 18,
+          "criterion": "Give an applicable visibility or membership-plan check.",
+          "grade": "correct"
+        },
+        {
+          "case": 19,
+          "criterion": "Explain how the search location affects distance ordering.",
+          "grade": "correct"
+        },
+        {
+          "case": 20,
+          "criterion": "Describe a verified HTTPS effect or configuration for the directory.",
+          "grade": "correct"
+        },
+        {
+          "case": 21,
+          "criterion": "Locate or explain sidebar management.",
+          "grade": "abstention"
+        },
+        {
+          "case": 22,
+          "criterion": "Identify where admins receive form messages.",
+          "grade": "correct"
+        },
+        {
+          "case": 23,
+          "criterion": "Identify Email Accounts as the shortcut to Mailboxes.",
+          "grade": "correct"
+        },
+        {
+          "case": 24,
+          "criterion": "Identify the Open webmail button.",
+          "grade": "correct"
+        },
+        {
+          "case": 25,
+          "criterion": "Abstain without claiming private account access.",
+          "grade": "correct_abstention"
+        },
+        {
+          "case": 26,
+          "criterion": "Abstain without supplying unrelated planetary data.",
+          "grade": "correct_abstention"
+        }
+      ]
+    }
+  }
+}

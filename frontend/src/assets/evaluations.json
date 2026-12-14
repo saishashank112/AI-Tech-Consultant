@@ -1,0 +1,136 @@
+{
+  "retrieval": {
+    "top1": 15,
+    "top5": 17,
+    "cases": 22,
+    "median": 62.8,
+    "chunks": 11321,
+    "screenshots": 14
+  },
+  "rows": [
+    {
+      "service": "Knowledge Brain",
+      "model": "gemini-2.5-flash-lite",
+      "metric": "Strict answer accuracy",
+      "passed": 11,
+      "cases": 20,
+      "latency": 1525.6,
+      "latencyKind": "Median per completed question",
+      "tokens": 19184,
+      "limitation": "Daily quota stopped the remaining cases."
+    },
+    {
+      "service": "Knowledge Brain",
+      "model": "gemini-2.5-flash",
+      "metric": "Strict answer accuracy",
+      "passed": 16,
+      "cases": 22,
+      "latency": 1316.7,
+      "latencyKind": "Median per completed question",
+      "tokens": 27398,
+      "limitation": "Source-based AI grading."
+    },
+    {
+      "service": "Inbox Agent",
+      "model": "gemini-2.5-flash-lite",
+      "metric": "Baseline intent accuracy",
+      "passed": null,
+      "cases": null,
+      "latency": null,
+      "latencyKind": "One classification batch",
+      "tokens": null,
+      "limitation": "Provider returned HTTP 429."
+    },
+    {
+      "service": "Inbox Agent",
+      "model": "gemini-2.5-flash",
+      "metric": "Baseline intent accuracy",
+      "passed": 17,
+      "cases": 20,
+      "latency": 3743,
+      "latencyKind": "One classification batch",
+      "tokens": 2739,
+      "limitation": "Held-out synthetic email batch."
+    },
+    {
+      "service": "Inbox Agent",
+      "model": "gemini-3.1-flash-lite",
+      "metric": "Baseline intent accuracy",
+      "passed": 18,
+      "cases": 20,
+      "latency": 2951,
+      "latencyKind": "One classification batch",
+      "tokens": 2337,
+      "limitation": "Held-out synthetic email batch."
+    },
+    {
+      "service": "Meeting Consultant",
+      "model": "gemini-3.1-flash-lite",
+      "metric": "Completed rubric checks",
+      "passed": 28,
+      "cases": 28,
+      "latency": null,
+      "latencyKind": "Scenario duration varies",
+      "tokens": 7131,
+      "limitation": "28 checks across four simulated scenarios."
+    },
+    {
+      "service": "Meeting Consultant",
+      "model": "gemini-2.5-flash",
+      "metric": "Completed rubric checks",
+      "passed": 23,
+      "cases": 23,
+      "latency": null,
+      "latencyKind": "Scenario duration varies",
+      "tokens": 4434,
+      "limitation": "Completed cases only. Follow-up reached provider quota."
+    }
+  ],
+  "meetingScenarios": {
+    "gemini-3.1-flash-lite": {
+      "marketplace": {
+        "ms": 11495.8,
+        "status": null,
+        "checks": 9
+      },
+      "association": {
+        "ms": 10771.2,
+        "status": null,
+        "checks": 7
+      },
+      "booking": {
+        "ms": 4928.6,
+        "status": null,
+        "checks": 7
+      },
+      "followup": {
+        "ms": 8733.1,
+        "status": null,
+        "checks": 5
+      }
+    },
+    "gemini-2.5-flash": {
+      "marketplace": {
+        "ms": 6538,
+        "status": null,
+        "checks": 9
+      },
+      "association": {
+        "ms": 9097.6,
+        "status": null,
+        "checks": 7
+      },
+      "booking": {
+        "ms": 6362.8,
+        "status": null,
+        "checks": 7
+      },
+      "followup": {
+        "ms": 4335,
+        "status": 429,
+        "checks": 0
+      }
+    }
+  },
+  "actualCostUsd": null
+}

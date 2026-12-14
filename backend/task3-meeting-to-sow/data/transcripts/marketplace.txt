@@ -1,0 +1,9 @@
+Consultant: This is a discovery meeting for the Harbor Makers vendor directory.
+Owner: We want shoppers to discover local makers and reduce the number of vendor enquiries we answer manually.
+Owner: We have a CSV with top-level categories and subcategories. Admin staff must be able to import it for launch.
+Owner: Vendors must submit an application with their business name, email address and a short description, and staff must review it before listing.
+Owner: The directory must be usable on a phone. We haven't agreed on accessibility acceptance criteria yet.
+Owner: We'd like an interactive map eventually. Keep the map outside this release.
+Consultant: Should vendors be able to take payments?
+Owner: No payments at launch. We have a budget ceiling of $12,000 and hope to launch in six weeks.
+Owner: We still need to decide who owns duplicate applications and how long they are retained.

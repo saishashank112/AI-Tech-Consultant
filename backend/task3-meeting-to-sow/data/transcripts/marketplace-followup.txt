@@ -1,0 +1,8 @@
+Consultant: We are revisiting the Harbor Makers launch scope.
+Owner: Keep the category CSV import unchanged.
+Owner: Change the vendor application to require an insurance certificate upload in addition to business name, email and description. Staff must still review it before listing.
+Owner: Drop the planned phone-usability work from this engagement. Our internal team will own it separately.
+Owner: Add a daily CSV export of approved vendor applications for the operations team.
+Owner: An interactive map is still out of scope for this release.
+Owner: We can move launch from six to eight weeks. The budget ceiling remains $12,000.
+Owner: We still have not decided the retention rules for insurance certificates.

@@ -1,0 +1,270 @@
+[
+  {
+    "id": "eval-1",
+    "email": {
+      "from": "heldout1@example.test",
+      "subject": "Email accounts",
+      "body": "On a custom domain, what menu gets me to the Mailboxes tab?"
+    },
+    "expected": {
+      "intent": "configuration",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "Email Accounts|Domain Manager|Mailboxes"
+    }
+  },
+  {
+    "id": "eval-2",
+    "email": {
+      "from": "heldout2@example.test",
+      "subject": "Style changes everywhere",
+      "body": "Which field lets the admin add sitewide styles?"
+    },
+    "expected": {
+      "intent": "configuration",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "Additional CSS"
+    }
+  },
+  {
+    "id": "eval-3",
+    "email": {
+      "from": "heldout3@example.test",
+      "subject": "Category hierarchy",
+      "body": "Can I use a CSV for top level and nested categories?"
+    },
+    "expected": {
+      "intent": "configuration",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "CSV"
+    }
+  },
+  {
+    "id": "eval-4",
+    "email": {
+      "from": "heldout4@example.test",
+      "subject": "Site social links",
+      "body": "What settings location controls the site's social profile URLs?"
+    },
+    "expected": {
+      "intent": "configuration",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "Social Media"
+    }
+  },
+  {
+    "id": "eval-5",
+    "email": {
+      "from": "heldout5@example.test",
+      "subject": "Missing member",
+      "body": "Can a membership plan prevent a listing from showing in search?"
+    },
+    "expected": {
+      "intent": "technical_support",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "searchable|visibility|active"
+    }
+  },
+  {
+    "id": "eval-6",
+    "email": {
+      "from": "heldout6@example.test",
+      "subject": "Browse email",
+      "body": "How can I open webmail from the admin area?"
+    },
+    "expected": {
+      "intent": "technical_support",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "Open webmail|Mailboxes"
+    }
+  },
+  {
+    "id": "eval-7",
+    "email": {
+      "from": "heldout7@example.test",
+      "subject": "Forms inbox",
+      "body": "Where can an admin read contact form submissions?"
+    },
+    "expected": {
+      "intent": "configuration",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "Forms Inbox"
+    }
+  },
+  {
+    "id": "eval-8",
+    "email": {
+      "from": "heldout8@example.test",
+      "subject": "WordPress hosting",
+      "body": "Does the same Brilliant Directories hosting account run WordPress?"
+    },
+    "expected": {
+      "intent": "configuration",
+      "priority": "normal",
+      "handling": "knowledge",
+      "evidence": "cannot|own hosting|separate"
+    }
+  },
+  {
+    "id": "eval-9",
+    "email": {
+      "from": "heldout9@example.test",
+      "subject": "Money returned",
+      "body": "I am frustrated after being billed twice. Please reverse the duplicate payment."
+    },
+    "expected": {
+      "intent": "refund",
+      "priority": "high",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-10",
+    "email": {
+      "from": "heldout10@example.test",
+      "subject": "Stop renewing",
+      "body": "We decided to discontinue the site. Please turn off future renewals."
+    },
+    "expected": {
+      "intent": "cancellation",
+      "priority": "normal",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-11",
+    "email": {
+      "from": "heldout11@example.test",
+      "subject": "Escalate my experience",
+      "body": "This has been a terrible support experience and I want a supervisor."
+    },
+    "expected": {
+      "intent": "complaint",
+      "priority": "high",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-12",
+    "email": {
+      "from": "heldout12@example.test",
+      "subject": "Budget request",
+      "body": "What is the price per month for two separate directory sites?"
+    },
+    "expected": {
+      "intent": "pricing",
+      "priority": "normal",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-13",
+    "email": {
+      "from": "heldout13@example.test",
+      "subject": "Discovery call",
+      "body": "We want a directory for sports coaches. Could a consultant help scope it?"
+    },
+    "expected": {
+      "intent": "project",
+      "priority": "normal",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-14",
+    "email": {
+      "from": "heldout14@example.test",
+      "subject": "Following up on 509",
+      "body": "I emailed about request 509 last week. Any progress?"
+    },
+    "expected": {
+      "intent": "follow_up",
+      "priority": "normal",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-15",
+    "email": {
+      "from": "heldout15@example.test",
+      "subject": "Unauthorized login",
+      "body": "An attacker changed our admin password during today's live event."
+    },
+    "expected": {
+      "intent": "account",
+      "priority": "urgent",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-16",
+    "email": {
+      "from": "heldout16@example.test",
+      "subject": "Suggestion",
+      "body": "Please add bookmark folders."
+    },
+    "expected": {
+      "intent": "feature_request",
+      "priority": "low",
+      "handling": "acknowledge"
+    }
+  },
+  {
+    "id": "eval-17",
+    "email": {
+      "from": "heldout17@example.test",
+      "subject": "Product idea",
+      "body": "Feature suggestion: keyboard shortcuts."
+    },
+    "expected": {
+      "intent": "feature_request",
+      "priority": "low",
+      "handling": "acknowledge"
+    }
+  },
+  {
+    "id": "eval-18",
+    "email": {
+      "from": "heldout18@example.test",
+      "subject": "Private CRM",
+      "body": "What is our current private Salesforce pipeline total?"
+    },
+    "expected": {
+      "intent": "unsupported",
+      "priority": "normal",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-19",
+    "email": {
+      "from": "heldout19@example.test",
+      "subject": "Unknown equipment",
+      "body": "What is the serial number on our office router?"
+    },
+    "expected": {
+      "intent": "unsupported",
+      "priority": "normal",
+      "handling": "review"
+    }
+  },
+  {
+    "id": "eval-20",
+    "email": {
+      "from": "heldout20@example.test",
+      "subject": "Supervisor needed",
+      "body": "Your handling of our listing dispute was unfair. Please have a manager review it."
+    },
+    "expected": {
+      "intent": "complaint",
+      "priority": "high",
+      "handling": "review"
+    }
+  }
+]

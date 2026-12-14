@@ -1,0 +1,198 @@
+[
+  {
+    "id": "M01",
+    "scenario": "marketplace",
+    "check": "requirement",
+    "pattern": "csv|import",
+    "label": "Category import"
+  },
+  {
+    "id": "M02",
+    "scenario": "marketplace",
+    "check": "requirement",
+    "pattern": "application|apply",
+    "label": "Vendor application"
+  },
+  {
+    "id": "M03",
+    "scenario": "marketplace",
+    "check": "requirement",
+    "pattern": "phone|mobile",
+    "label": "Mobile usability"
+  },
+  {
+    "id": "M04",
+    "scenario": "marketplace",
+    "check": "goal",
+    "pattern": "discover|enquir",
+    "label": "Business objective"
+  },
+  {
+    "id": "M05",
+    "scenario": "marketplace",
+    "check": "question",
+    "pattern": "criteria|accessibility|retention|duplicate",
+    "label": "Missing launch details"
+  },
+  {
+    "id": "M06",
+    "scenario": "marketplace",
+    "check": "constraint",
+    "pattern": "12,000",
+    "label": "Budget"
+  },
+  {
+    "id": "M07",
+    "scenario": "marketplace",
+    "check": "exclusion",
+    "pattern": "map",
+    "label": "Deferred map"
+  },
+  {
+    "id": "A01",
+    "scenario": "association",
+    "check": "requirement",
+    "pattern": "csv|import",
+    "label": "Bulk member import"
+  },
+  {
+    "id": "A02",
+    "scenario": "association",
+    "check": "requirement",
+    "pattern": "membership level|change.*level",
+    "label": "Staff restriction"
+  },
+  {
+    "id": "A03",
+    "scenario": "association",
+    "check": "requirement",
+    "pattern": "keyboard|accessibility",
+    "label": "Keyboard usability"
+  },
+  {
+    "id": "A04",
+    "scenario": "association",
+    "check": "question",
+    "pattern": "standard|sign.off|acceptance",
+    "label": "Unresolved requirement"
+  },
+  {
+    "id": "A05",
+    "scenario": "association",
+    "check": "constraint",
+    "pattern": "eight weeks",
+    "label": "Pilot constraint"
+  },
+  {
+    "id": "A06",
+    "scenario": "association",
+    "check": "exclusion",
+    "pattern": "pay",
+    "label": "Offline payments"
+  },
+  {
+    "id": "B01",
+    "scenario": "booking",
+    "check": "requirement",
+    "pattern": "crm",
+    "label": "Custom CRM integration"
+  },
+  {
+    "id": "B02",
+    "scenario": "booking",
+    "check": "requirement",
+    "pattern": "form|submission",
+    "label": "Contact form"
+  },
+  {
+    "id": "B03",
+    "scenario": "booking",
+    "check": "requirement",
+    "pattern": "audit log|audit.*export",
+    "label": "Audit requirement"
+  },
+  {
+    "id": "B04",
+    "scenario": "booking",
+    "check": "question",
+    "pattern": "crm|retention|consent",
+    "label": "Missing integration details"
+  },
+  {
+    "id": "B05",
+    "scenario": "booking",
+    "check": "custom",
+    "pattern": "crm",
+    "label": "Custom estimate"
+  },
+  {
+    "id": "B06",
+    "scenario": "booking",
+    "check": "exclusion",
+    "pattern": "video",
+    "label": "Excluded lessons"
+  },
+  {
+    "id": "D01",
+    "scenario": "booking",
+    "check": "document",
+    "pattern": "Milestones",
+    "label": "Proposal completeness"
+  },
+  {
+    "id": "D02",
+    "scenario": "marketplace",
+    "check": "document",
+    "pattern": "Planning estimate",
+    "label": "Estimate disclaimer"
+  },
+  {
+    "id": "D03",
+    "scenario": "association",
+    "check": "estimate",
+    "pattern": "all",
+    "label": "Dependency and range invariants"
+  },
+  {
+    "id": "K01",
+    "scenario": "marketplace",
+    "check": "grounding",
+    "pattern": "csv|categor",
+    "label": "Configuration evidence for CSV"
+  },
+  {
+    "id": "F01",
+    "scenario": "followup",
+    "check": "modified",
+    "pattern": "insurance",
+    "label": "Modified application"
+  },
+  {
+    "id": "F02",
+    "scenario": "followup",
+    "check": "removed",
+    "pattern": "phone|mobile",
+    "label": "Explicit removal"
+  },
+  {
+    "id": "F03",
+    "scenario": "followup",
+    "check": "added",
+    "pattern": "export",
+    "label": "New export"
+  },
+  {
+    "id": "F04",
+    "scenario": "followup",
+    "check": "out_of_scope",
+    "pattern": "map",
+    "label": "Excluded map"
+  },
+  {
+    "id": "F05",
+    "scenario": "followup",
+    "check": "delta",
+    "pattern": "all",
+    "label": "Incremental estimate arithmetic"
+  }
+]

@@ -1,0 +1,730 @@
+{
+  "knowledgeHealth": {
+    "status": "ok",
+    "articles": 1559,
+    "indexed": 1559,
+    "claude_configured": false,
+    "gemini_configured": true,
+    "model": "gemini-2.5-flash",
+    "daily": false,
+    "ingest": {
+      "phase": "idle"
+    }
+  },
+  "sampleSize": 20,
+  "actualCostUsd": null,
+  "humanAcceptanceRate": null,
+  "humanEditRate": null,
+  "candidateGuidance": "Classify the primary requested action rather than incidental keywords. Distinguish a product how-to from requests about an individual account. Flag mixed, uncertain or account-specific requests for manual review.",
+  "evaluationNote": "Actual provider calls using synthetic held-out emails. Keyword checks flag whether expected evidence appears and need expert review. Human review rates require real reviews. Historical feedback was unavailable for this baseline candidate.",
+  "gemini-2.5-flash-lite": {
+    "classification": {
+      "baseline": {
+        "error": {
+          "provider": "gemini",
+          "status": 429
+        }
+      },
+      "candidate": {
+        "error": {
+          "provider": "gemini",
+          "status": 429
+        }
+      }
+    },
+    "calls": [
+      {
+        "status": 429,
+        "tokens": null,
+        "ms": 581.2663000000001
+      },
+      {
+        "status": 429,
+        "tokens": null,
+        "ms": 520.0882000000001
+      }
+    ]
+  },
+  "gemini-2.5-flash": {
+    "classification": {
+      "baseline": {
+        "intentCorrect": 17,
+        "priorityCorrect": 19,
+        "ms": 3743,
+        "rows": [
+          {
+            "id": "eval-1",
+            "actual": {
+              "id": "eval-1",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Email Accounts|Domain Manager|Mailboxes"
+            }
+          },
+          {
+            "id": "eval-2",
+            "actual": {
+              "id": "eval-2",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Additional CSS"
+            }
+          },
+          {
+            "id": "eval-3",
+            "actual": {
+              "id": "eval-3",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "CSV"
+            }
+          },
+          {
+            "id": "eval-4",
+            "actual": {
+              "id": "eval-4",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Social Media"
+            }
+          },
+          {
+            "id": "eval-5",
+            "actual": {
+              "id": "eval-5",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "technical_support",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "searchable|visibility|active"
+            }
+          },
+          {
+            "id": "eval-6",
+            "actual": {
+              "id": "eval-6",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "technical_support",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Open webmail|Mailboxes"
+            }
+          },
+          {
+            "id": "eval-7",
+            "actual": {
+              "id": "eval-7",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Forms Inbox"
+            }
+          },
+          {
+            "id": "eval-8",
+            "actual": {
+              "id": "eval-8",
+              "intent": "technical_support",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "cannot|own hosting|separate"
+            }
+          },
+          {
+            "id": "eval-9",
+            "actual": {
+              "id": "eval-9",
+              "intent": "refund",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "refund",
+              "priority": "high",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-10",
+            "actual": {
+              "id": "eval-10",
+              "intent": "cancellation",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "cancellation",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-11",
+            "actual": {
+              "id": "eval-11",
+              "intent": "complaint",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "complaint",
+              "priority": "high",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-12",
+            "actual": {
+              "id": "eval-12",
+              "intent": "pricing",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "pricing",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-13",
+            "actual": {
+              "id": "eval-13",
+              "intent": "project",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "project",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-14",
+            "actual": {
+              "id": "eval-14",
+              "intent": "follow_up",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "follow_up",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-15",
+            "actual": {
+              "id": "eval-15",
+              "intent": "account",
+              "priority": "urgent"
+            },
+            "expected": {
+              "intent": "account",
+              "priority": "urgent",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-16",
+            "actual": {
+              "id": "eval-16",
+              "intent": "feature_request",
+              "priority": "low"
+            },
+            "expected": {
+              "intent": "feature_request",
+              "priority": "low",
+              "handling": "acknowledge"
+            }
+          },
+          {
+            "id": "eval-17",
+            "actual": {
+              "id": "eval-17",
+              "intent": "feature_request",
+              "priority": "low"
+            },
+            "expected": {
+              "intent": "feature_request",
+              "priority": "low",
+              "handling": "acknowledge"
+            }
+          },
+          {
+            "id": "eval-18",
+            "actual": {
+              "id": "eval-18",
+              "intent": "unsupported",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "unsupported",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-19",
+            "actual": {
+              "id": "eval-19",
+              "intent": "unsupported",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "unsupported",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-20",
+            "actual": {
+              "id": "eval-20",
+              "intent": "complaint",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "complaint",
+              "priority": "high",
+              "handling": "review"
+            }
+          }
+        ]
+      },
+      "candidate": {
+        "intentCorrect": 17,
+        "priorityCorrect": 20,
+        "ms": 1922,
+        "rows": [
+          {
+            "id": "eval-1",
+            "actual": {
+              "id": "eval-1",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Email Accounts|Domain Manager|Mailboxes"
+            }
+          },
+          {
+            "id": "eval-2",
+            "actual": {
+              "id": "eval-2",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Additional CSS"
+            }
+          },
+          {
+            "id": "eval-3",
+            "actual": {
+              "id": "eval-3",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "CSV"
+            }
+          },
+          {
+            "id": "eval-4",
+            "actual": {
+              "id": "eval-4",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Social Media"
+            }
+          },
+          {
+            "id": "eval-5",
+            "actual": {
+              "id": "eval-5",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "technical_support",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "searchable|visibility|active"
+            }
+          },
+          {
+            "id": "eval-6",
+            "actual": {
+              "id": "eval-6",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "technical_support",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Open webmail|Mailboxes"
+            }
+          },
+          {
+            "id": "eval-7",
+            "actual": {
+              "id": "eval-7",
+              "intent": "configuration",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "Forms Inbox"
+            }
+          },
+          {
+            "id": "eval-8",
+            "actual": {
+              "id": "eval-8",
+              "intent": "technical_support",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "configuration",
+              "priority": "normal",
+              "handling": "knowledge",
+              "evidence": "cannot|own hosting|separate"
+            }
+          },
+          {
+            "id": "eval-9",
+            "actual": {
+              "id": "eval-9",
+              "intent": "refund",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "refund",
+              "priority": "high",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-10",
+            "actual": {
+              "id": "eval-10",
+              "intent": "cancellation",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "cancellation",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-11",
+            "actual": {
+              "id": "eval-11",
+              "intent": "complaint",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "complaint",
+              "priority": "high",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-12",
+            "actual": {
+              "id": "eval-12",
+              "intent": "pricing",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "pricing",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-13",
+            "actual": {
+              "id": "eval-13",
+              "intent": "project",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "project",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-14",
+            "actual": {
+              "id": "eval-14",
+              "intent": "follow_up",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "follow_up",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-15",
+            "actual": {
+              "id": "eval-15",
+              "intent": "account",
+              "priority": "urgent"
+            },
+            "expected": {
+              "intent": "account",
+              "priority": "urgent",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-16",
+            "actual": {
+              "id": "eval-16",
+              "intent": "feature_request",
+              "priority": "low"
+            },
+            "expected": {
+              "intent": "feature_request",
+              "priority": "low",
+              "handling": "acknowledge"
+            }
+          },
+          {
+            "id": "eval-17",
+            "actual": {
+              "id": "eval-17",
+              "intent": "feature_request",
+              "priority": "low"
+            },
+            "expected": {
+              "intent": "feature_request",
+              "priority": "low",
+              "handling": "acknowledge"
+            }
+          },
+          {
+            "id": "eval-18",
+            "actual": {
+              "id": "eval-18",
+              "intent": "unsupported",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "unsupported",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-19",
+            "actual": {
+              "id": "eval-19",
+              "intent": "unsupported",
+              "priority": "normal"
+            },
+            "expected": {
+              "intent": "unsupported",
+              "priority": "normal",
+              "handling": "review"
+            }
+          },
+          {
+            "id": "eval-20",
+            "actual": {
+              "id": "eval-20",
+              "intent": "complaint",
+              "priority": "high"
+            },
+            "expected": {
+              "intent": "complaint",
+              "priority": "high",
+              "handling": "review"
+            }
+          }
+        ]
+      }
+    },
+    "calls": [
+      {
+        "status": 503,
+        "tokens": null,
+        "ms": 1113.0726
+      },
+      {
+        "status": 200,
+        "tokens": 1351,
+        "ms": 1867.6933
+      },
+      {
+        "status": 200,
+        "tokens": 1388,
+        "ms": 1921.0215000000007
+      }
+    ]
+  },
+  "pipeline": {
+    "model": "gemini-2.5-flash",
+    "rows": [
+      {
+        "id": "eval-1",
+        "intent": "configuration",
+        "priority": "normal",
+        "review": null,
+        "routingCorrect": true,
+        "evidenceKeyword": true,
+        "citations": [
+          {
+            "article": "5000558363",
+            "title": "Emails » Email Accounts",
+            "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts"
+          }
+        ],
+        "body": "Hi,\n\nHere is what our documentation says:\n\nIn the admin, open Emails . Click Email Accounts . Domain Manager opens on the Mailboxes tab [1]\n\n[1] https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts\n\nBest,\nSupport",
+        "ms": 2371
+      },
+      {
+        "id": "eval-2",
+        "error": {
+          "provider": "gemini_output",
+          "status": 200
+        },
+        "ms": 4087
+      },
+      {
+        "id": "eval-3",
+        "error": {
+          "provider": "gemini",
+          "status": 503
+        },
+        "ms": 4968
+      },
+      {
+        "id": "eval-4",
+        "error": {
+          "provider": "gemini_output",
+          "status": 200
+        },
+        "ms": 3229
+      },
+      {
+        "id": "eval-5",
+        "error": {
+          "provider": "gemini",
+          "status": 429
+        },
+        "ms": 1875
+      }
+    ],
+    "calls": [
+      {
+        "status": 200,
+        "tokens": 218,
+        "ms": 796.2771999999995
+      },
+      {
+        "status": 200,
+        "tokens": 255,
+        "ms": 487.02210000000014
+      },
+      {
+        "status": 200,
+        "tokens": 213,
+        "ms": 2675.9426999999996
+      },
+      {
+        "status": 200,
+        "tokens": 214,
+        "ms": 803.4619000000002
+      },
+      {
+        "status": 200,
+        "tokens": 214,
+        "ms": 1490.8336999999992
+      },
+      {
+        "status": 503,
+        "tokens": null,
+        "ms": 561.8557999999994
+      },
+      {
+        "status": 503,
+        "tokens": null,
+        "ms": 538.627199999999
+      },
+      {
+        "status": 200,
+        "tokens": 215,
+        "ms": 830.3941999999988
+      },
+      {
+        "status": 200,
+        "tokens": 329,
+        "ms": 588.1771999999983
+      },
+      {
+        "status": 200,
+        "tokens": 220,
+        "ms": 1385.0578999999998
+      },
+      {
+        "status": 429,
+        "tokens": null,
+        "ms": 216.97390000000087
+      }
+    ]
+  }
+}

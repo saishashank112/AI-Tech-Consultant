@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic>=2
+anthropic
+chromadb
+sentence-transformers
+beautifulsoup4
+httpx
+APScheduler<4
+pytest
+python-dotenv
+httpx2  # Anthropic SDK mock transport

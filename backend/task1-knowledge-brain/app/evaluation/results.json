@@ -1,0 +1,331 @@
+{
+  "sitemap_sha256": "5923a9f943d570e7dff8fb0592eb8bca72469ce51bd390c0b2ab3fd318fb7905",
+  "sitemap_rows": 1719,
+  "article_rows": 1560,
+  "duplicate_article_urls": 0,
+  "unique_article_ids": 1560,
+  "missing_article_ids": [
+    "12000030833"
+  ],
+  "metadata_mismatch": [],
+  "indexed_records": 1559,
+  "pending_removals": 0,
+  "video_metadata_only": [
+    "12000021084"
+  ],
+  "duplicate_body_groups": [
+    [
+      "12000093694",
+      "12000093695"
+    ],
+    [
+      "12000093724",
+      "12000093725"
+    ]
+  ],
+  "unique_image_urls": 6170,
+  "stored_images": 14,
+  "expected_chunks": 11321,
+  "actual_chunks": 11321,
+  "missing_chunks": [],
+  "unexpected_chunks": [],
+  "stale_chunks": [],
+  "articles": 1559,
+  "chunks": 11321,
+  "screenshots": 14,
+  "top1": 15,
+  "top5": 17,
+  "cases": 22,
+  "retrieval_latency": {
+    "median_ms": 62.8,
+    "p95_ms": 113.8
+  },
+  "results": [
+    {
+      "question": "Can I send a newsletter to everyone at once?",
+      "expected": "5000558357",
+      "actual": [
+        "12000004622",
+        "12000100763",
+        "12000004622",
+        "12000004622",
+        "12000070238"
+      ],
+      "rank": null,
+      "retrieval_ms": 88.6
+    },
+    {
+      "question": "Where do I create a new email mailbox?",
+      "expected": "5000558363",
+      "actual": [
+        "5000558363",
+        "5000558363",
+        "12000004468",
+        "12000045575",
+        "12000004622"
+      ],
+      "rank": 1,
+      "retrieval_ms": 75.9
+    },
+    {
+      "question": "How do I redirect incoming mail to another address?",
+      "expected": "5000558373",
+      "actual": [
+        "12000109760",
+        "12000034035",
+        "12000109760",
+        "5000682632",
+        "12000109760"
+      ],
+      "rank": null,
+      "retrieval_ms": 56.3
+    },
+    {
+      "question": "Where do I set my directory's social media links?",
+      "expected": "5000558389",
+      "actual": [
+        "5000558389",
+        "5000558389",
+        "5000558389",
+        "12000052828",
+        "12000052828"
+      ],
+      "rank": 1,
+      "retrieval_ms": 59.7
+    },
+    {
+      "question": "Can I upload my category list from a spreadsheet?",
+      "expected": "5000558401",
+      "actual": [
+        "5000558401",
+        "5000558475",
+        "12000052823",
+        "5000558475",
+        "5000558401"
+      ],
+      "rank": 1,
+      "retrieval_ms": 59.8
+    },
+    {
+      "question": "How do I bulk import members from a CSV?",
+      "expected": "5000558475",
+      "actual": [
+        "5000558475",
+        "5000558475",
+        "5000558475",
+        "5000558475",
+        "12000091681"
+      ],
+      "rank": 1,
+      "retrieval_ms": 70.4
+    },
+    {
+      "question": "How can I change the site's default CSS?",
+      "expected": "5000559709",
+      "actual": [
+        "5000559709",
+        "5000559709",
+        "12000076876",
+        "12000043606",
+        "12000019747"
+      ],
+      "rank": 1,
+      "retrieval_ms": 147.2
+    },
+    {
+      "question": "Where can an administrator sign in to webmail?",
+      "expected": "5000559800",
+      "actual": [
+        "5000559800",
+        "5000559800",
+        "12000109760",
+        "5000559800",
+        "5000559800"
+      ],
+      "rank": 1,
+      "retrieval_ms": 113.1
+    },
+    {
+      "question": "How do I stop recurring payments for a member?",
+      "expected": "5000567728",
+      "actual": [
+        "5000567728",
+        "12000046232",
+        "5000674165",
+        "12000008873",
+        "5000567728"
+      ],
+      "rank": 1,
+      "retrieval_ms": 96.2
+    },
+    {
+      "question": "Which columns are required when importing members?",
+      "expected": "5000568062",
+      "actual": [
+        "5000558475",
+        "5000568062",
+        "5000558475",
+        "5000558475",
+        "5000558475"
+      ],
+      "rank": 2,
+      "retrieval_ms": 93.2
+    },
+    {
+      "question": "Can my directory also host a WordPress site?",
+      "expected": "5000614045",
+      "actual": [
+        "5000614045",
+        "5000614045",
+        "5000614045",
+        "12000110288",
+        "12000110288"
+      ],
+      "rank": 1,
+      "retrieval_ms": 113.8
+    },
+    {
+      "question": "Where can a member see their profile traffic?",
+      "expected": "5000619186",
+      "actual": [
+        "12000103850",
+        "5000619186",
+        "5000619186",
+        "5000619186",
+        "12000049125"
+      ],
+      "rank": 2,
+      "retrieval_ms": 76.2
+    },
+    {
+      "question": "Should I enable every post type at launch?",
+      "expected": "5000636428",
+      "actual": [
+        "5000636428",
+        "5000636428",
+        "5000636428",
+        "12000053202",
+        "12000108054"
+      ],
+      "rank": 1,
+      "retrieval_ms": 62.3
+    },
+    {
+      "question": "Where can I get help with my directory?",
+      "expected": "5000649874",
+      "actual": [
+        "5000649874",
+        "5000649874",
+        "12000048833",
+        "5000649876",
+        "5000649876"
+      ],
+      "rank": 1,
+      "retrieval_ms": 53.7
+    },
+    {
+      "question": "Which issues does the support team cover?",
+      "expected": "5000649876",
+      "actual": [
+        "5000649876",
+        "12000048833",
+        "12000006845",
+        "5000649876",
+        "12000048833"
+      ],
+      "rank": 1,
+      "retrieval_ms": 61.8
+    },
+    {
+      "question": "What do the different support ticket statuses mean?",
+      "expected": "5000649894",
+      "actual": [
+        "5000649894",
+        "12000107674",
+        "12000107674",
+        "12000107674",
+        "12000107674"
+      ],
+      "rank": 1,
+      "retrieval_ms": 54.4
+    },
+    {
+      "question": "Can search suggest keywords as visitors type?",
+      "expected": "5000657865",
+      "actual": [
+        "5000657865",
+        "12000058863",
+        "12000073931",
+        "5000657865",
+        "12000004676"
+      ],
+      "rank": 1,
+      "retrieval_ms": 60.4
+    },
+    {
+      "question": "Why is a member missing from my search results?",
+      "expected": "5000660016",
+      "actual": [
+        "5000660016",
+        "12000087573",
+        "5000660016",
+        "12000087485",
+        "12000108609"
+      ],
+      "rank": 1,
+      "retrieval_ms": 57.4
+    },
+    {
+      "question": "How does distance affect the order of results?",
+      "expected": "5000662041",
+      "actual": [
+        "5000662041",
+        "5000662041",
+        "5000662041",
+        "5000662041",
+        "5000662041"
+      ],
+      "rank": 1,
+      "retrieval_ms": 56.2
+    },
+    {
+      "question": "How does HTTPS work for a directory domain?",
+      "expected": "5000665570",
+      "actual": [
+        "12000019271",
+        "12000090590",
+        "12000019271",
+        "12000019271",
+        "12000090590"
+      ],
+      "rank": null,
+      "retrieval_ms": 63.4
+    },
+    {
+      "question": "How can I manage the sidebars on my pages?",
+      "expected": "5000673365",
+      "actual": [
+        "12000018932",
+        "12000018932",
+        "12000002791",
+        "12000047136",
+        "12000103064"
+      ],
+      "rank": null,
+      "retrieval_ms": 56.4
+    },
+    {
+      "question": "Where do messages submitted through website forms go?",
+      "expected": "5000673655",
+      "actual": [
+        "12000078795",
+        "12000009368",
+        "12000078794",
+        "12000078795",
+        "5000619186"
+      ],
+      "rank": null,
+      "retrieval_ms": 64.0
+    }
+  ]
+}

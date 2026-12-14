@@ -1,0 +1,2761 @@
+{
+  "knowledge_health": {
+    "status": "ok",
+    "articles": 1559,
+    "indexed": 1559,
+    "claude_configured": false,
+    "gemini_configured": true,
+    "model": "gemini-2.5-flash",
+    "daily": false,
+    "ingest": {
+      "phase": "idle"
+    }
+  },
+  "actual_cost_usd": null,
+  "cost_note": "Provider responses lack billing totals; direct Gemini token counts exclude Task 1 calls.",
+  "approval_note": "Approval is tested through isolated HTTP integration; no live provider involved.",
+  "models": {
+    "gemini-3.1-flash-lite": {
+      "scenarios": {
+        "marketplace": {
+          "ms": 11495.8,
+          "checks": [
+            {
+              "case": "M01",
+              "label": "Category import",
+              "pass": true
+            },
+            {
+              "case": "M02",
+              "label": "Vendor application",
+              "pass": true
+            },
+            {
+              "case": "M03",
+              "label": "Mobile usability",
+              "pass": true
+            },
+            {
+              "case": "M04",
+              "label": "Business objective",
+              "pass": true
+            },
+            {
+              "case": "M05",
+              "label": "Missing launch details",
+              "pass": true
+            },
+            {
+              "case": "M06",
+              "label": "Budget",
+              "pass": true
+            },
+            {
+              "case": "M07",
+              "label": "Deferred map",
+              "pass": true
+            },
+            {
+              "case": "D02",
+              "label": "Estimate disclaimer",
+              "pass": true
+            },
+            {
+              "case": "K01",
+              "label": "Configuration evidence for CSV",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "marketplace",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Enable shoppers to discover local makers to reduce manual vendor enquiries."
+                ],
+                "included": [
+                  "R002",
+                  "R003",
+                  "R004"
+                ],
+                "exclusions": [
+                  "Interactive map.",
+                  "Vendor payment processing.",
+                  "Implementation for R003 is excluded pending discovery.",
+                  "Implementation for R004 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Enable shoppers to discover local makers to reduce manual vendor enquiries.",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "We want shoppers to discover local makers and reduce the number of vendor enquiries we answer manually.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "directory search",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Import categories and subcategories from CSV.",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "We have a CSV with top-level categories and subcategories. Admin staff must be able to import it for launch.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "import categories from csv",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Vendor application process with admin review.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Vendors must submit an application with their business name, email address and a short description, and staff must review it before listing.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "vendor application form with admin approval",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Interactive map.",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "We'd like an interactive map eventually. Keep the map outside this release.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "interactive map",
+                    "effort": "large",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R005"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Vendor payment processing.",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "No payments at launch.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "payment gateway",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R006"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "Mobile responsiveness.",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "The directory must be usable on a phone.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "mobile responsive design",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R004"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "What are the accessibility acceptance criteria?",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "We haven't agreed on accessibility acceptance criteria yet.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "How should duplicate vendor applications be handled?",
+                    "evidence": [
+                      {
+                        "turn": 9,
+                        "quote": "We still need to decide who owns duplicate applications and how long they are retained.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 8,
+                  "quote": "We have a budget ceiling of $12,000",
+                  "transcript_ref": "marketplace"
+                },
+                {
+                  "turn": 8,
+                  "quote": "hope to launch in six weeks.",
+                  "transcript_ref": "marketplace"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "existing",
+                  "explanation": "Verified article excerpts support a product-first approach. Confirm plan access and fit.",
+                  "citations": [
+                    {
+                      "article": "5000558401",
+                      "title": "How To Import Categories Via CSV File",
+                      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558401-how-to-import-categories-via-csv-file"
+                    }
+                  ],
+                  "excerpts": [
+                    "To import a category structure via CSV file (useful for quickly importing large category structures), please follow the steps below for creating the file. [1]"
+                  ],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "f9f3864621614be994769053b0875923"
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R006",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R002-01",
+                  "requirement_id": "R002",
+                  "label": "Verify existing behavior for requirement R002",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "A test account and acceptance examples are supplied."
+                  ],
+                  "risks": [
+                    "The documented capability may only partly cover the intended workflow."
+                  ]
+                },
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Investigate requirement R003",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R004-01",
+                  "requirement_id": "R004",
+                  "label": "Investigate requirement R004",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 7,
+                "high": 14
+              }
+            }
+          },
+          "change": null
+        },
+        "association": {
+          "ms": 10771.2,
+          "checks": [
+            {
+              "case": "A01",
+              "label": "Bulk member import",
+              "pass": true
+            },
+            {
+              "case": "A02",
+              "label": "Staff restriction",
+              "pass": true
+            },
+            {
+              "case": "A03",
+              "label": "Keyboard usability",
+              "pass": true
+            },
+            {
+              "case": "A04",
+              "label": "Unresolved requirement",
+              "pass": true
+            },
+            {
+              "case": "A05",
+              "label": "Pilot constraint",
+              "pass": true
+            },
+            {
+              "case": "A06",
+              "label": "Offline payments",
+              "pass": true
+            },
+            {
+              "case": "D03",
+              "label": "Dependency and range invariants",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "association",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Enable members to manage their own profiles to reduce administrative workload."
+                ],
+                "included": [
+                  "R002",
+                  "R003",
+                  "R004",
+                  "R006"
+                ],
+                "exclusions": [
+                  "Payment processing feature.",
+                  "Implementation for R003 is excluded pending discovery.",
+                  "Implementation for R004 is excluded pending discovery.",
+                  "Implementation for R006 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Enable members to manage their own profiles to reduce administrative workload.",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "The goal is to help members keep their association profiles up to date and cut the load on our office.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "member profile management",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Bulk import member records from CSV files.",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "Staff must bulk import our current member records from a CSV with roughly 1,800 rows.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "import members from csv",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Members can update contact details via sign-in.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Members need to sign in and update their contact details",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "member login and profile edit",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Restrict membership level changes to staff only.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "only staff can change their membership level.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "member role management",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R004"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Payment processing feature.",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "Do not build a payment feature for this phase.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R005"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "Keyboard accessibility support.",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "The portal must be usable with a keyboard.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "accessibility",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R006"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "What accessibility standard must the portal meet?",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "We haven't decided what standard the release needs to meet.",
+                        "transcript_ref": "association"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "Who is authorized to sign off on the project?",
+                    "evidence": [
+                      {
+                        "turn": 7,
+                        "quote": "the board has not confirmed who can sign off on it.",
+                        "transcript_ref": "association"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 7,
+                  "quote": "We have about $18,000.",
+                  "transcript_ref": "association"
+                },
+                {
+                  "turn": 7,
+                  "quote": "We want a pilot in eight weeks",
+                  "transcript_ref": "association"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "existing",
+                  "explanation": "Verified article excerpts support a product-first approach. Confirm plan access and fit.",
+                  "citations": [
+                    {
+                      "article": "5000558475",
+                      "title": "How To Import Members Via CSV File",
+                      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file"
+                    }
+                  ],
+                  "excerpts": [
+                    "and select Import Members via CSV File . [1]",
+                    "The Import settings will allow the user to select the membership plan the new listings will belong to. [1]",
+                    "A second option will allow the admin to determine the status of the listings upon import: Set as ACTIVE Members or Set as NOT ACTIVE Members . [1]"
+                  ],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R006",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "5bf1635d5538488faecdd2208cf30da2"
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R002-01",
+                  "requirement_id": "R002",
+                  "label": "Verify existing behavior for requirement R002",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "A test account and acceptance examples are supplied."
+                  ],
+                  "risks": [
+                    "The documented capability may only partly cover the intended workflow."
+                  ]
+                },
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Investigate requirement R003",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R004-01",
+                  "requirement_id": "R004",
+                  "label": "Investigate requirement R004",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R006-01",
+                  "requirement_id": "R006",
+                  "label": "Investigate requirement R006",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 9,
+                "high": 18
+              }
+            }
+          },
+          "change": null
+        },
+        "booking": {
+          "ms": 4928.6,
+          "checks": [
+            {
+              "case": "B01",
+              "label": "Custom CRM integration",
+              "pass": true
+            },
+            {
+              "case": "B02",
+              "label": "Contact form",
+              "pass": true
+            },
+            {
+              "case": "B03",
+              "label": "Audit requirement",
+              "pass": true
+            },
+            {
+              "case": "B04",
+              "label": "Missing integration details",
+              "pass": true
+            },
+            {
+              "case": "B05",
+              "label": "Custom estimate",
+              "pass": true
+            },
+            {
+              "case": "B06",
+              "label": "Excluded lessons",
+              "pass": true
+            },
+            {
+              "case": "D01",
+              "label": "Proposal completeness",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "booking",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Generate tutor enquiries without increasing operations staff headcount."
+                ],
+                "included": [
+                  "R002",
+                  "R003",
+                  "R004"
+                ],
+                "exclusions": [
+                  "Real-time video lessons.",
+                  "Implementation for R002 is excluded pending discovery.",
+                  "Implementation for R004 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Generate tutor enquiries without increasing operations staff headcount.",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "Our goal is to generate more enquiries for tutors without expanding our operations team.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Visitors contact tutors via form and staff review submissions in admin inbox.",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "Visitors need to contact a tutor through a form, and our staff need to review submissions in an admin inbox.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": "contact form for members",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Daily sync of opted-in enquiry records to CRM.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "We need a custom integration that syncs opted-in enquiry records into our CRM once a day.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "large",
+                    "explicitly_custom": true,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Real-time video lessons.",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "Please leave real-time video lessons out of this release.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R005"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "Restrict enquiry access to authorized staff and maintain audit log of exports.",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "Only authorized staff should see enquiry details, and we need an audit log of exports.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R004"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "Which CRM edition is currently in use?",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "I don't know which CRM edition we have",
+                        "transcript_ref": "booking"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "Who will provide API access for the CRM integration?",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "or who will supply API access.",
+                        "transcript_ref": "booking"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "What are the specific requirements for consent and data retention?",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "We need to be clear about consent and retention before anything is exported.",
+                        "transcript_ref": "booking"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 7,
+                  "quote": "The initial budget is $15,000",
+                  "transcript_ref": "booking"
+                },
+                {
+                  "turn": 7,
+                  "quote": "we are aiming for a ten-week pilot.",
+                  "transcript_ref": "booking"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "custom",
+                  "explanation": "Client explicitly requested custom work. Feasibility remains to be confirmed.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R002-01",
+                  "requirement_id": "R002",
+                  "label": "Investigate requirement R002",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Implement and test requirement R003",
+                  "kind": "custom",
+                  "hours": {
+                    "low": 28,
+                    "high": 56
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Interfaces, credentials and acceptance criteria are agreed before work."
+                  ],
+                  "risks": [
+                    "Vendor access, data quality and integration complexity can widen this range."
+                  ]
+                },
+                {
+                  "id": "R003-02",
+                  "requirement_id": "R003",
+                  "label": "Verify acceptance and document handover",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 1,
+                    "high": 3
+                  },
+                  "dependencies": [
+                    "R003-01"
+                  ],
+                  "assumptions": [
+                    "Client supplies representative test cases."
+                  ],
+                  "risks": [
+                    "Acceptance rework beyond the agreed cases is excluded."
+                  ]
+                },
+                {
+                  "id": "R004-01",
+                  "requirement_id": "R004",
+                  "label": "Investigate requirement R004",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 34,
+                "high": 69
+              }
+            }
+          },
+          "change": null
+        },
+        "followup": {
+          "ms": 8733.1,
+          "checks": [
+            {
+              "case": "F01",
+              "label": "Modified application",
+              "pass": true
+            },
+            {
+              "case": "F02",
+              "label": "Explicit removal",
+              "pass": true
+            },
+            {
+              "case": "F03",
+              "label": "New export",
+              "pass": true
+            },
+            {
+              "case": "F04",
+              "label": "Excluded map",
+              "pass": true
+            },
+            {
+              "case": "F05",
+              "label": "Incremental estimate arithmetic",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "marketplace",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Enable shoppers to discover local makers to reduce manual vendor enquiries."
+                ],
+                "included": [
+                  "R002",
+                  "R003",
+                  "R007"
+                ],
+                "exclusions": [
+                  "Mobile responsiveness.",
+                  "Interactive map.",
+                  "Vendor payment processing.",
+                  "Implementation for R003 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Enable shoppers to discover local makers to reduce manual vendor enquiries.",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "We want shoppers to discover local makers and reduce the number of vendor enquiries we answer manually.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "directory search",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Import categories and subcategories from CSV.",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "We have a CSV with top-level categories and subcategories. Admin staff must be able to import it for launch.",
+                        "transcript_ref": "marketplace"
+                      },
+                      {
+                        "turn": 2,
+                        "quote": "Keep the category CSV import unchanged.",
+                        "transcript_ref": "followup"
+                      }
+                    ],
+                    "product_query": "import categories from csv",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Vendor application process with admin review, requiring business name, email address, short description, and an insurance certificate upload.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Vendors must submit an application with their business name, email address and a short description, and staff must review it before listing.",
+                        "transcript_ref": "marketplace"
+                      },
+                      {
+                        "turn": 3,
+                        "quote": "Change the vendor application to require an insurance certificate upload in addition to business name, email and description.",
+                        "transcript_ref": "followup"
+                      },
+                      {
+                        "turn": 3,
+                        "quote": "Staff must still review it before listing.",
+                        "transcript_ref": "followup"
+                      }
+                    ],
+                    "product_query": "add file upload field to member signup form",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Interactive map.",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "We'd like an interactive map eventually. Keep the map outside this release.",
+                        "transcript_ref": "marketplace"
+                      },
+                      {
+                        "turn": 6,
+                        "quote": "An interactive map is still out of scope for this release.",
+                        "transcript_ref": "followup"
+                      }
+                    ],
+                    "product_query": "interactive map",
+                    "effort": "large",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R005"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Vendor payment processing.",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "No payments at launch.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "payment gateway",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R006"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Daily CSV export of approved vendor applications",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "Add a daily CSV export of approved vendor applications for the operations team.",
+                        "transcript_ref": "followup"
+                      }
+                    ],
+                    "product_query": "export members to csv",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R007"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "Mobile responsiveness.",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "The directory must be usable on a phone.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "mobile responsive design",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R004"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "What are the accessibility acceptance criteria?",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "We haven't agreed on accessibility acceptance criteria yet.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "How should duplicate vendor applications be handled?",
+                    "evidence": [
+                      {
+                        "turn": 9,
+                        "quote": "We still need to decide who owns duplicate applications and how long they are retained.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "What are the retention rules for insurance certificates?",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "We still have not decided the retention rules for insurance certificates.",
+                        "transcript_ref": "followup"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 8,
+                  "quote": "We have a budget ceiling of $12,000",
+                  "transcript_ref": "marketplace"
+                },
+                {
+                  "turn": 8,
+                  "quote": "hope to launch in six weeks.",
+                  "transcript_ref": "marketplace"
+                },
+                {
+                  "turn": 7,
+                  "quote": "We can move launch from six to eight weeks.",
+                  "transcript_ref": "followup"
+                },
+                {
+                  "turn": 7,
+                  "quote": "The budget ceiling remains $12,000.",
+                  "transcript_ref": "followup"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "existing",
+                  "explanation": "Verified article excerpts support a product-first approach. Confirm plan access and fit.",
+                  "citations": [
+                    {
+                      "article": "5000558401",
+                      "title": "How To Import Categories Via CSV File",
+                      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558401-how-to-import-categories-via-csv-file"
+                    }
+                  ],
+                  "excerpts": [
+                    "To import a category structure via CSV file (useful for quickly importing large category structures), please follow the steps below for creating the file. [1]"
+                  ],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "3d13af5145e64159850f44bd0024f082"
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "not_applicable",
+                  "explanation": "Excluded from revised scope.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R006",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R007",
+                  "mode": "configuration",
+                  "explanation": "Verified article excerpts support a product-first approach. Confirm plan access and fit.",
+                  "citations": [
+                    {
+                      "article": "12000045147",
+                      "title": "My Members \u00bb Search Members Overview",
+                      "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045147-my-members-search-members-overview"
+                    }
+                  ],
+                  "excerpts": [
+                    "Export List of Current Members Exports the currently filtered member data, including fields such as email addresses and phone numbers, into a downloadable CSV file. \u26a0 ADD-ON REQUIRED \u2014 Export Member Data: This option is only available when the Export Member Data add-on is active on the site. [1]"
+                  ],
+                  "escalation_id": null
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R002-01",
+                  "requirement_id": "R002",
+                  "label": "Verify existing behavior for requirement R002",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "A test account and acceptance examples are supplied."
+                  ],
+                  "risks": [
+                    "The documented capability may only partly cover the intended workflow."
+                  ]
+                },
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Investigate requirement R003",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R007-01",
+                  "requirement_id": "R007",
+                  "label": "Configure requirement R007",
+                  "kind": "configuration",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Required plan and admin access are available."
+                  ],
+                  "risks": [
+                    "Account settings or plan entitlements can differ."
+                  ]
+                },
+                {
+                  "id": "R007-02",
+                  "requirement_id": "R007",
+                  "label": "Verify acceptance and document handover",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 1,
+                    "high": 3
+                  },
+                  "dependencies": [
+                    "R007-01"
+                  ],
+                  "assumptions": [
+                    "Client supplies representative test cases."
+                  ],
+                  "risks": [
+                    "Acceptance rework beyond the agreed cases is excluded."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 9,
+                "high": 19
+              }
+            }
+          },
+          "change": {
+            "baseline_version": 1,
+            "changes": [
+              {
+                "action": "modified",
+                "previous_id": "R003",
+                "current_id": "R003",
+                "description": "Require insurance certificate upload for vendor applications",
+                "evidence": [
+                  {
+                    "turn": 3,
+                    "quote": "Change the vendor application to require an insurance certificate upload in addition to business name, email and description.",
+                    "transcript_ref": "followup"
+                  }
+                ],
+                "rationale": "Added a mandatory insurance certificate upload field to the existing vendor application process.",
+                "additional": {
+                  "low": 1,
+                  "high": 3
+                }
+              },
+              {
+                "action": "removed",
+                "previous_id": "R004",
+                "current_id": null,
+                "description": "Phone-usability work",
+                "evidence": [
+                  {
+                    "turn": 4,
+                    "quote": "Drop the planned phone-usability work from this engagement.",
+                    "transcript_ref": "followup"
+                  }
+                ],
+                "rationale": "Mobile responsiveness work has been explicitly dropped from the current engagement.",
+                "additional": {
+                  "low": 0,
+                  "high": 0
+                }
+              },
+              {
+                "action": "added",
+                "previous_id": null,
+                "current_id": "R007",
+                "description": "Daily CSV export of approved vendor applications",
+                "evidence": [
+                  {
+                    "turn": 5,
+                    "quote": "Add a daily CSV export of approved vendor applications for the operations team.",
+                    "transcript_ref": "followup"
+                  }
+                ],
+                "rationale": "New requirement to provide a daily CSV export of approved vendor applications.",
+                "additional": {
+                  "low": 4,
+                  "high": 9
+                }
+              },
+              {
+                "action": "out_of_scope",
+                "previous_id": "R005",
+                "current_id": "R005",
+                "description": "Interactive map",
+                "evidence": [
+                  {
+                    "turn": 6,
+                    "quote": "An interactive map is still out of scope for this release.",
+                    "transcript_ref": "followup"
+                  }
+                ],
+                "rationale": "The interactive map remains out of scope for this release.",
+                "additional": {
+                  "low": 0,
+                  "high": 0
+                }
+              }
+            ],
+            "additional": {
+              "low": 5,
+              "high": 12
+            }
+          }
+        }
+      },
+      "gemini_calls": [
+        {
+          "status": 200,
+          "tokens": 1267
+        },
+        {
+          "status": 200,
+          "tokens": 139
+        },
+        {
+          "status": 200,
+          "tokens": 1224
+        },
+        {
+          "status": 200,
+          "tokens": 282
+        },
+        {
+          "status": 200,
+          "tokens": 1211
+        },
+        {
+          "status": 200,
+          "tokens": 1138
+        },
+        {
+          "status": 200,
+          "tokens": 1682
+        },
+        {
+          "status": 200,
+          "tokens": 188
+        }
+      ],
+      "prior_attempts": []
+    },
+    "gemini-2.5-flash": {
+      "scenarios": {
+        "marketplace": {
+          "ms": 6538.0,
+          "checks": [
+            {
+              "case": "M01",
+              "label": "Category import",
+              "pass": true
+            },
+            {
+              "case": "M02",
+              "label": "Vendor application",
+              "pass": true
+            },
+            {
+              "case": "M03",
+              "label": "Mobile usability",
+              "pass": true
+            },
+            {
+              "case": "M04",
+              "label": "Business objective",
+              "pass": true
+            },
+            {
+              "case": "M05",
+              "label": "Missing launch details",
+              "pass": true
+            },
+            {
+              "case": "M06",
+              "label": "Budget",
+              "pass": true
+            },
+            {
+              "case": "M07",
+              "label": "Deferred map",
+              "pass": true
+            },
+            {
+              "case": "D02",
+              "label": "Estimate disclaimer",
+              "pass": true
+            },
+            {
+              "case": "K01",
+              "label": "Configuration evidence for CSV",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "marketplace",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Help shoppers discover local makers",
+                  "Reduce the number of manual vendor enquiries answered by staff"
+                ],
+                "included": [
+                  "R003",
+                  "R004",
+                  "R005",
+                  "R006"
+                ],
+                "exclusions": [
+                  "Interactive map feature",
+                  "Vendor payment processing",
+                  "Implementation for R004 is excluded pending discovery.",
+                  "Implementation for R005 is excluded pending discovery.",
+                  "Implementation for R006 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Help shoppers discover local makers",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "We want shoppers to discover local makers and reduce the number of vendor enquiries we answer manually.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  },
+                  {
+                    "kind": "business",
+                    "description": "Reduce the number of manual vendor enquiries answered by staff",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "We want shoppers to discover local makers and reduce the number of vendor enquiries we answer manually.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Import top-level categories and subcategories from a CSV for launch",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "We have a CSV with top-level categories and subcategories. Admin staff must be able to import it for launch.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "import categories csv",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Vendor application submission including business name, email address, and short description",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Vendors must submit an application with their business name, email address and a short description, and staff must review it before listing.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "vendor registration application",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R004"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Staff review of vendor applications before listing",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Vendors must submit an application with their business name, email address and a short description, and staff must review it before listing.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "approve member listings",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R005"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Interactive map feature",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "We'd like an interactive map eventually. Keep the map outside this release.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "interactive map",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R007"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Vendor payment processing",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "No payments at launch. We have a budget ceiling of $12,000 and hope to launch in six weeks.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": "paid member subscriptions",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R008"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "Mobile usability for the directory",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "The directory must be usable on a phone. We haven't agreed on accessibility acceptance criteria yet.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R006"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "What are the accessibility acceptance criteria?",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "We haven't agreed on accessibility acceptance criteria yet.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "Who owns duplicate applications and how long are they retained?",
+                    "evidence": [
+                      {
+                        "turn": 9,
+                        "quote": "We still need to decide who owns duplicate applications and how long they are retained.",
+                        "transcript_ref": "marketplace"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 8,
+                  "quote": "We have a budget ceiling of $12,000 and hope to launch in six weeks.",
+                  "transcript_ref": "marketplace"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "existing",
+                  "explanation": "Verified article excerpts support a product-first approach. Confirm plan access and fit.",
+                  "citations": [
+                    {
+                      "article": "5000558401",
+                      "title": "How To Import Categories Via CSV File",
+                      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558401-how-to-import-categories-via-csv-file"
+                    }
+                  ],
+                  "excerpts": [
+                    "To import a category structure via CSV file (useful for quickly importing large category structures), please follow the steps below for creating the file. [1]"
+                  ],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "392313dac8f5405597990669450f51c9"
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "fe01ddf256af4b4fac90ff92cfac0dac"
+                },
+                {
+                  "requirement_id": "R006",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R007",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R008",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Verify existing behavior for requirement R003",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 1,
+                    "high": 2
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "A test account and acceptance examples are supplied."
+                  ],
+                  "risks": [
+                    "The documented capability may only partly cover the intended workflow."
+                  ]
+                },
+                {
+                  "id": "R004-01",
+                  "requirement_id": "R004",
+                  "label": "Investigate requirement R004",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R005-01",
+                  "requirement_id": "R005",
+                  "label": "Investigate requirement R005",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R006-01",
+                  "requirement_id": "R006",
+                  "label": "Investigate requirement R006",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 8,
+                "high": 16
+              }
+            }
+          },
+          "change": null
+        },
+        "association": {
+          "ms": 9097.6,
+          "checks": [
+            {
+              "case": "A01",
+              "label": "Bulk member import",
+              "pass": true
+            },
+            {
+              "case": "A02",
+              "label": "Staff restriction",
+              "pass": true
+            },
+            {
+              "case": "A03",
+              "label": "Keyboard usability",
+              "pass": true
+            },
+            {
+              "case": "A04",
+              "label": "Unresolved requirement",
+              "pass": true
+            },
+            {
+              "case": "A05",
+              "label": "Pilot constraint",
+              "pass": true
+            },
+            {
+              "case": "A06",
+              "label": "Offline payments",
+              "pass": true
+            },
+            {
+              "case": "D03",
+              "label": "Dependency and range invariants",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "association",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Help members keep their association profiles up to date and reduce the administrative load on the office."
+                ],
+                "included": [
+                  "R002",
+                  "R003",
+                  "R004",
+                  "R006"
+                ],
+                "exclusions": [
+                  "Do not build a payment feature for this phase.",
+                  "Implementation for R003 is excluded pending discovery.",
+                  "Implementation for R004 is excluded pending discovery.",
+                  "Implementation for R006 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Help members keep their association profiles up to date and reduce the administrative load on the office.",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "The goal is to help members keep their association profiles up to date and cut the load on our office.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Staff must bulk import current member records from a CSV file with roughly 1,800 rows.",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "Staff must bulk import our current member records from a CSV with roughly 1,800 rows.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "import users from CSV",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Members can sign in and update their contact details.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Members need to sign in and update their contact details, but only staff can change their membership level.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "member profile update",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Only staff can change a member's membership level.",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "Members need to sign in and update their contact details, but only staff can change their membership level.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": "admin member management",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R004"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Do not build a payment feature for this phase.",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "Do not build a payment feature for this phase. We will keep handling payments offline.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R005"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "The portal must be usable with a keyboard.",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "The portal must be usable with a keyboard. We haven't decided what standard the release needs to meet.",
+                        "transcript_ref": "association"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R006"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "What accessibility standard does the release need to meet?",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "We haven't decided what standard the release needs to meet.",
+                        "transcript_ref": "association"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "Who can sign off on the pilot?",
+                    "evidence": [
+                      {
+                        "turn": 7,
+                        "quote": "the board has not confirmed who can sign off on it.",
+                        "transcript_ref": "association"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 7,
+                  "quote": "We have about $18,000.",
+                  "transcript_ref": "association"
+                },
+                {
+                  "turn": 7,
+                  "quote": "We want a pilot in eight weeks",
+                  "transcript_ref": "association"
+                },
+                {
+                  "turn": 7,
+                  "quote": "the board has not confirmed who can sign off on it.",
+                  "transcript_ref": "association"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "existing",
+                  "explanation": "Verified article excerpts support a product-first approach. Confirm plan access and fit.",
+                  "citations": [
+                    {
+                      "article": "5000558475",
+                      "title": "How To Import Members Via CSV File",
+                      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558475-how-to-import-members-via-csv-file"
+                    }
+                  ],
+                  "excerpts": [
+                    "The Import settings will allow the user to select the membership plan the new listings will belong to. [1]",
+                    "A second option will allow the admin to determine the status of the listings upon import: Set as ACTIVE Members or Set as NOT ACTIVE Members . [1]"
+                  ],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "0f6aa8fe296442c7afe78b5a6868f94d"
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R006",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R002-01",
+                  "requirement_id": "R002",
+                  "label": "Verify existing behavior for requirement R002",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "A test account and acceptance examples are supplied."
+                  ],
+                  "risks": [
+                    "The documented capability may only partly cover the intended workflow."
+                  ]
+                },
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Investigate requirement R003",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R004-01",
+                  "requirement_id": "R004",
+                  "label": "Investigate requirement R004",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R006-01",
+                  "requirement_id": "R006",
+                  "label": "Investigate requirement R006",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 8,
+                "high": 16
+              }
+            }
+          },
+          "change": null
+        },
+        "booking": {
+          "ms": 6362.8,
+          "checks": [
+            {
+              "case": "B01",
+              "label": "Custom CRM integration",
+              "pass": true
+            },
+            {
+              "case": "B02",
+              "label": "Contact form",
+              "pass": true
+            },
+            {
+              "case": "B03",
+              "label": "Audit requirement",
+              "pass": true
+            },
+            {
+              "case": "B04",
+              "label": "Missing integration details",
+              "pass": true
+            },
+            {
+              "case": "B05",
+              "label": "Custom estimate",
+              "pass": true
+            },
+            {
+              "case": "B06",
+              "label": "Excluded lessons",
+              "pass": true
+            },
+            {
+              "case": "D01",
+              "label": "Proposal completeness",
+              "pass": true
+            }
+          ],
+          "proposal": {
+            "proposal": {
+              "title": "booking",
+              "summary": "This proposal outlines the work, discovery items and acceptance milestones identified in the meeting.",
+              "scope": {
+                "objectives": [
+                  "Generate more enquiries for tutors without expanding the operations team"
+                ],
+                "included": [
+                  "R002",
+                  "R003",
+                  "R004"
+                ],
+                "exclusions": [
+                  "Real-time video lessons excluded from this release",
+                  "Implementation for R002 is excluded pending discovery.",
+                  "Implementation for R004 is excluded pending discovery."
+                ],
+                "milestones": [
+                  "Confirm requirements and access",
+                  "Configure or develop the agreed scope",
+                  "Verify acceptance and hand over"
+                ],
+                "deliverables": [
+                  "Requirements and acceptance checklist",
+                  "Verified configuration and agreed implementation",
+                  "Handover notes and open-items register"
+                ],
+                "assumptions": [
+                  "Planning estimates are a range in person-hours. They are subject to access, discovery and acceptance criteria.",
+                  "Budget and target dates are discussion constraints. Fees and delivery dates require a separate agreement.",
+                  "The estimate excludes vendor fees, scope changes and unresolved implementation work."
+                ]
+              }
+            },
+            "analysis": {
+              "business": {
+                "goals": [
+                  {
+                    "kind": "business",
+                    "description": "Generate more enquiries for tutors without expanding the operations team",
+                    "evidence": [
+                      {
+                        "turn": 2,
+                        "quote": "Our goal is to generate more enquiries for tutors without expanding our operations team.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R001"
+                  }
+                ]
+              },
+              "requirements": {
+                "functional": [
+                  {
+                    "kind": "functional",
+                    "description": "Visitors contact tutors through a form and staff review submissions in an admin inbox",
+                    "evidence": [
+                      {
+                        "turn": 3,
+                        "quote": "Visitors need to contact a tutor through a form, and our staff need to review submissions in an admin inbox.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": "contact form admin inbox",
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R002"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Custom integration to sync opted-in enquiry records into CRM once a day",
+                    "evidence": [
+                      {
+                        "turn": 4,
+                        "quote": "We need a custom integration that syncs opted-in enquiry records into our CRM once a day.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": "CRM integration daily sync",
+                    "effort": "large",
+                    "explicitly_custom": true,
+                    "explicitly_excluded": false,
+                    "id": "R003"
+                  },
+                  {
+                    "kind": "functional",
+                    "description": "Real-time video lessons excluded from this release",
+                    "evidence": [
+                      {
+                        "turn": 6,
+                        "quote": "Please leave real-time video lessons out of this release.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": null,
+                    "effort": "small",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": true,
+                    "id": "R005"
+                  }
+                ],
+                "nonfunctional": [
+                  {
+                    "kind": "nonfunctional",
+                    "description": "Only authorized staff should see enquiry details and audit log of exports required",
+                    "evidence": [
+                      {
+                        "turn": 5,
+                        "quote": "Only authorized staff should see enquiry details, and we need an audit log of exports.",
+                        "transcript_ref": "booking"
+                      }
+                    ],
+                    "product_query": "staff permissions audit log",
+                    "effort": "medium",
+                    "explicitly_custom": false,
+                    "explicitly_excluded": false,
+                    "id": "R004"
+                  }
+                ]
+              },
+              "clarifications": {
+                "questions": [
+                  {
+                    "question": "Which CRM edition do we have?",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "I don't know which CRM edition we have or who will supply API access.",
+                        "transcript_ref": "booking"
+                      }
+                    ]
+                  },
+                  {
+                    "question": "Who will supply API access?",
+                    "evidence": [
+                      {
+                        "turn": 8,
+                        "quote": "I don't know which CRM edition we have or who will supply API access.",
+                        "transcript_ref": "booking"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "constraints": [
+                {
+                  "turn": 7,
+                  "quote": "The initial budget is $15,000 and we are aiming for a ten-week pilot.",
+                  "transcript_ref": "booking"
+                }
+              ],
+              "chunk_count": 1
+            },
+            "knowledge": {
+              "matches": [
+                {
+                  "requirement_id": "R001",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R002",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": "46dfb7394cef4c0c9aa9498da55f1e1c"
+                },
+                {
+                  "requirement_id": "R003",
+                  "mode": "custom",
+                  "explanation": "Client explicitly requested custom work. Feasibility remains to be confirmed.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R004",
+                  "mode": "unsupported",
+                  "explanation": "Available evidence does not establish the full requirement. Confirm in discovery.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                },
+                {
+                  "requirement_id": "R005",
+                  "mode": "not_applicable",
+                  "explanation": "Business objective or excluded item.",
+                  "citations": [],
+                  "excerpts": [],
+                  "escalation_id": null
+                }
+              ]
+            },
+            "estimates": {
+              "tasks": [
+                {
+                  "id": "R002-01",
+                  "requirement_id": "R002",
+                  "label": "Investigate requirement R002",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 2,
+                    "high": 4
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                },
+                {
+                  "id": "R003-01",
+                  "requirement_id": "R003",
+                  "label": "Implement and test requirement R003",
+                  "kind": "custom",
+                  "hours": {
+                    "low": 28,
+                    "high": 56
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Interfaces, credentials and acceptance criteria are agreed before work."
+                  ],
+                  "risks": [
+                    "Vendor access, data quality and integration complexity can widen this range."
+                  ]
+                },
+                {
+                  "id": "R003-02",
+                  "requirement_id": "R003",
+                  "label": "Verify acceptance and document handover",
+                  "kind": "verification",
+                  "hours": {
+                    "low": 1,
+                    "high": 3
+                  },
+                  "dependencies": [
+                    "R003-01"
+                  ],
+                  "assumptions": [
+                    "Client supplies representative test cases."
+                  ],
+                  "risks": [
+                    "Acceptance rework beyond the agreed cases is excluded."
+                  ]
+                },
+                {
+                  "id": "R004-01",
+                  "requirement_id": "R004",
+                  "label": "Investigate requirement R004",
+                  "kind": "discovery",
+                  "hours": {
+                    "low": 3,
+                    "high": 6
+                  },
+                  "dependencies": [],
+                  "assumptions": [
+                    "Discovery is time-boxed and includes feasibility only."
+                  ],
+                  "risks": [
+                    "Implementation remains unestimated until scope and feasibility are confirmed."
+                  ]
+                }
+              ],
+              "total": {
+                "low": 34,
+                "high": 69
+              }
+            }
+          },
+          "change": null
+        },
+        "followup": {
+          "error": "gemini_http",
+          "http_status": 429,
+          "ms": 4335.0
+        }
+      },
+      "gemini_calls": [
+        {
+          "status": 200,
+          "tokens": 1065
+        },
+        {
+          "status": 200,
+          "tokens": 141
+        },
+        {
+          "status": 503,
+          "tokens": null
+        },
+        {
+          "status": 200,
+          "tokens": 1037
+        },
+        {
+          "status": 200,
+          "tokens": 194
+        },
+        {
+          "status": 200,
+          "tokens": 922
+        },
+        {
+          "status": 200,
+          "tokens": 1075
+        },
+        {
+          "status": 429,
+          "tokens": null
+        }
+      ],
+      "prior_attempts": []
+    }
+  }
+}

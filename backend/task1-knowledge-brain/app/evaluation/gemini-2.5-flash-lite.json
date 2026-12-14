@@ -1,0 +1,664 @@
+{
+  "prior_errors": [
+    {
+      "kind": "text",
+      "question": "What do the different support ticket statuses mean?",
+      "expected": "5000649894",
+      "retrieved": [
+        "5000649894",
+        "12000107674",
+        "12000107674",
+        "12000107674",
+        "12000107674"
+      ],
+      "calls": [
+        {
+          "status": 429,
+          "tokens": null
+        }
+      ],
+      "latency_ms": 456.5,
+      "citation_check": null,
+      "answer": "I don't have enough verified information to answer that.",
+      "citations": [],
+      "reason": "provider_or_retrieval_error"
+    }
+  ],
+  "model": "gemini-2.5-flash-lite",
+  "actual_cost_usd": null,
+  "reason_cost_unavailable": "No billing amounts in generateContent responses.",
+  "tokens_reported": 19184,
+  "text_latency": {
+    "median_ms": 1390.8,
+    "p95_ms": 2745.6
+  },
+  "rows": [
+    {
+      "kind": "text",
+      "question": "Can I send a newsletter to everyone at once?",
+      "expected": "5000558357",
+      "retrieved": [
+        "12000004622",
+        "12000100763",
+        "12000004622",
+        "12000004622",
+        "12000070238"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 766
+        }
+      ],
+      "latency_ms": 3286.6,
+      "citation_check": true,
+      "answer": "Each email address receives the newsletter only once. [1]\ne new Send Newsletter module to allow email addresses on the same domain to be included as recipients in newsletter campaigns. [2]\nthe newsletter and confirm the recipient list before sending or scheduling the campaign. [1]",
+      "citations": [
+        {
+          "article": "12000004622",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000004622-emails-send-newsletter-new-email-newsletter",
+          "title": "Emails \u00bb Send Newsletter \u00bb New Email Newsletter"
+        },
+        {
+          "article": "12000100763",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100763-07-19-2024-software-update",
+          "title": "07/19/2024 - Software Update"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Where do I create a new email mailbox?",
+      "expected": "5000558363",
+      "retrieved": [
+        "5000558363",
+        "5000558363",
+        "12000004468",
+        "12000045575",
+        "12000004622"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 882
+        }
+      ],
+      "latency_ms": 1184.9,
+      "citation_check": true,
+      "answer": "Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . [1]\nOn the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. [1]",
+      "citations": [
+        {
+          "article": "5000558363",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+          "title": "Emails \u00bb Email Accounts"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "How do I redirect incoming mail to another address?",
+      "expected": "5000558373",
+      "retrieved": [
+        "12000109760",
+        "12000034035",
+        "12000109760",
+        "5000682632",
+        "12000109760"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 934
+        }
+      ],
+      "latency_ms": 1122.4,
+      "citation_check": true,
+      "answer": "Send all unrouted email offers Bounce it back, Keep in the catch-all mailbox, and Send it to (1); the note below explains each choice (2). Here, mail to addresses that do not exist goes to matt@selfautomated.com. [1]",
+      "citations": [
+        {
+          "article": "12000109760",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109760-settings-domain-manager-mailboxes-and-email-routing",
+          "title": "Settings \u00bb Domain Manager \u00bb Mailboxes and Email Routing"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Where do I set my directory's social media links?",
+      "expected": "5000558389",
+      "retrieved": [
+        "5000558389",
+        "5000558389",
+        "5000558389",
+        "12000052828",
+        "12000052828"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 1045
+        }
+      ],
+      "latency_ms": 1660.4,
+      "citation_check": true,
+      "answer": "The Social Media tab of the General Settings page holds the links to the website's own social media pages. [1]\nOpen it from Settings \u00bb General Settings , then click the Social Media tab. [1]\nSocial Media Links Facebook : EG https://www.facebook.com/CompanyFacebook Instagram : EG https://www.instagram.com/CompanyInstagram YouTube : EG https://www.youtube.com/@CompanyYouTube TikTok : EG https://www.tiktok.com/@name LinkedIn : EG https://www.linkedin.com/company/CompanyLinkedIn X (formerly Twitter): EG https://x.com/CompanyX WhatsApp : EG https://wa.me/1XXXXXXXXXX Pinterest : EG https://www.pinterest.com/CompanyPinterest Snapchat : EG https://www.snapchat.com/@username Blog or RSS Feed : a link to the website's blog or RSS feed, EG https://www.yourwebsite.com/blog [1]",
+      "citations": [
+        {
+          "article": "5000558389",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+          "title": "Settings \u00bb General Settings \u00bb Social Media Tab"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Can I upload my category list from a spreadsheet?",
+      "expected": "5000558401",
+      "retrieved": [
+        "5000558401",
+        "5000558475",
+        "12000052823",
+        "5000558475",
+        "5000558401"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 1064
+        }
+      ],
+      "latency_ms": 2304.3,
+      "citation_check": null,
+      "answer": "I don't have enough verified information to answer that.",
+      "citations": [],
+      "reason": "invalid_quote"
+    },
+    {
+      "kind": "text",
+      "question": "How do I bulk import members from a CSV?",
+      "expected": "5000558475",
+      "retrieved": [
+        "5000558475",
+        "5000558475",
+        "5000558475",
+        "5000558475",
+        "12000091681"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 1183
+        }
+      ],
+      "latency_ms": 2277.4,
+      "citation_check": null,
+      "answer": "I don't have enough verified information to answer that.",
+      "citations": [],
+      "reason": "invalid_evidence"
+    },
+    {
+      "kind": "text",
+      "question": "How can I change the site's default CSS?",
+      "expected": "5000559709",
+      "retrieved": [
+        "5000559709",
+        "5000559709",
+        "12000076876",
+        "12000043606",
+        "12000019747"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 933
+        }
+      ],
+      "latency_ms": 1276.8,
+      "citation_check": true,
+      "answer": "The Additional CSS field applies custom CSS to every page of the website. It is useful for changing the header, the footer, the page background, or any other area that should look the same on all pages. CSS added here overrides the default CSS of the template. Adding Custom CSS Go to Settings >> Design Settings and open the Custom CSS / HEAD tab (1). Add the custom CSS rules to the Additional CSS editor (2). Check the status line under the editor (3). It should read CSS looks valid. (see Live CSS Checker below). Click Save Changes . Important: there is no need to include <style> tags. Enter the CSS rules only. [1]",
+      "citations": [
+        {
+          "article": "5000559709",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets",
+          "title": "How to Override and Edit Default CSS stylesheets"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Where can an administrator sign in to webmail?",
+      "expected": "5000559800",
+      "retrieved": [
+        "5000559800",
+        "5000559800",
+        "12000109760",
+        "5000559800",
+        "5000559800"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 1029
+        }
+      ],
+      "latency_ms": 1272.2,
+      "citation_check": true,
+      "answer": "For administrators without cPanel access, Open webmail links to the website's address followed by /webmail , such as https://www.example.com/webmail , which is the webmail sign-in [1]\nFor other administrators, Open webmail opens the ordinary webmail sign-in page, which asks for the mailbox password. [2]\nFor other administrators, Open webmail opens the webmail sign-in page; enter the full email address and the mailbox password there. [1]",
+      "citations": [
+        {
+          "article": "5000559800",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000559800-how-to-access-webmail-through-the-admin-area",
+          "title": "How To Access Webmail Through the Admin Area"
+        },
+        {
+          "article": "12000109760",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109760-settings-domain-manager-mailboxes-and-email-routing",
+          "title": "Settings \u00bb Domain Manager \u00bb Mailboxes and Email Routing"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "How do I stop recurring payments for a member?",
+      "expected": "5000567728",
+      "retrieved": [
+        "5000567728",
+        "12000046232",
+        "5000674165",
+        "12000008873",
+        "5000567728"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 968
+        }
+      ],
+      "latency_ms": 1390.8,
+      "citation_check": true,
+      "answer": "End Subscription: Use this button to stop (Cancel) the subscription related to that specific payment. If there are unpaid invoices, the system will cancel them as well. Clicking it opens the Confirm End Subscription window, which has an optional Reason for cancelling box (up to 1,000 characters). A reason entered there is saved with the cancellation and shown on the Finance \u00bb [1]\nAn admin can end (cancel) a member's subscription from three places in the admin area. Ending a subscription stops all future payments for it and cancels its unpaid invoices. Each route asks for confirmation first and offers an optional box to record why the subscription is being cancelled. Transaction History The member's Payment History, Subscriptions tab The member's Payment History, Transactions tab Important: Ending a subscription from the admin dashboard does not deactivate the member\u2019s account. To completely remove a member so they no longer appear on the website\u2019s front end, the site admin must manually [2]",
+      "citations": [
+        {
+          "article": "12000046232",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+          "title": "Finance \u00bb Transaction History"
+        },
+        {
+          "article": "5000567728",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "title": "How Do I Cancel Payment Subscriptions - Orders"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Which columns are required when importing members?",
+      "expected": "5000568062",
+      "retrieved": [
+        "5000558475",
+        "5000568062",
+        "5000558475",
+        "5000558475",
+        "5000558475"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 925
+        }
+      ],
+      "latency_ms": 1262.2,
+      "citation_check": true,
+      "answer": "Country Code (country_code) Field Variable: country_code Two-letter country codes are assigned to each listing. Although only the country_code is strictly required, omitting the zip_code and city fields prevents accurate geo-coding, resulting in an incomplete user experience. [1]\nProfession Name (profession_name) Field Variable: profession_name Top-level categories associated with each member. This is the minimum required to have members import and display properly. [1]",
+      "citations": [
+        {
+          "article": "5000568062",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+          "title": "Mandatory Fields For Member Imports"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Can my directory also host a WordPress site?",
+      "expected": "5000614045",
+      "retrieved": [
+        "5000614045",
+        "5000614045",
+        "5000614045",
+        "12000110288",
+        "12000110288"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 867
+        }
+      ],
+      "latency_ms": 1346.1,
+      "citation_check": true,
+      "answer": "No. WordPress cannot be hosted on a Brilliant Directories account. [1]\nThe hosting account that runs the directory is meant for the directory alone, and no third-party software, including WordPress, can be installed there. [1]\nWordPress is never hosted by Brilliant Directories. [2]\nThe WordPress website runs on its own hosting account. [2]",
+      "citations": [
+        {
+          "article": "5000614045",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000614045-can-i-host-a-wordpress-site-on-brilliant-directories-",
+          "title": "Can I host a Wordpress site on Brilliant Directories?"
+        },
+        {
+          "article": "12000110288",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000110288-settings-domain-manager-connect-a-wordpress-website",
+          "title": "Settings \u00bb Domain Manager \u00bb Connect a WordPress Website"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Where can a member see their profile traffic?",
+      "expected": "5000619186",
+      "retrieved": [
+        "12000103850",
+        "5000619186",
+        "5000619186",
+        "5000619186",
+        "12000049125"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 988
+        }
+      ],
+      "latency_ms": 2468.5,
+      "citation_check": true,
+      "answer": "Profile Views If the Profile Statistics Add-On and setting are enabled, the amount of views the profile has received, will be displayed here. [1]\nThe admins will be able to see the amount of views in the member search results, as well as in the member's Profile Analytics tab (opened from Actions \u00bb Account Details) if the profile statistics are enabled for the membership plan : [2]\nThe Member Profile Analytics add-on is a click tracking tool, provides insights for admins and members with valuable data such as profile views, clicks to their website, visits to their social media profiles and member posts \u2013 all broken down by day, month and year. [2]",
+      "citations": [
+        {
+          "article": "12000103850",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000103850-my-members-search-members-members-table",
+          "title": "My Members \u00bb Search Members \u00bb Members Table"
+        },
+        {
+          "article": "5000619186",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+          "title": "Member Profile Analytics"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Should I enable every post type at launch?",
+      "expected": "5000636428",
+      "retrieved": [
+        "5000636428",
+        "5000636428",
+        "5000636428",
+        "12000053202",
+        "12000108054"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 961
+        }
+      ],
+      "latency_ms": 1378.5,
+      "citation_check": true,
+      "answer": "It is better to choose [1]\nIt is better to choose one or two post types that have a ton of member content, which provides an excellent user experience, than to have 10 post types with just a few posts on each. [1]\nThe best practice is to select one or two post types that bring to the industry the most value and do a fantastic job creating content for these. [1]\nSo we recommend starting out on this amazing journey by picking one or two post types for the initial launch! [1]",
+      "citations": [
+        {
+          "article": "5000636428",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000636428-don-t-activate-all-of-the-post-types-prior-to-the-website-launch",
+          "title": "Don't Activate All Of The Post Types Prior To the Website Launch"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Where can I get help with my directory?",
+      "expected": "5000649874",
+      "retrieved": [
+        "5000649874",
+        "5000649874",
+        "12000048833",
+        "5000649876",
+        "5000649876"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 897
+        }
+      ],
+      "latency_ms": 1244.5,
+      "citation_check": true,
+      "answer": "Help Center Articles Our knowledge base is filled with great documentation about how the directory software works inside and out! [1]\nContact Technical Support Can't find what you are looking for in either of the places above, contact our team directly. We're happy to help! Submit A Ticket \u00bb (Fastest Response) Or Email support@brilliantdirectories.com \u00bb (Takes Longer To Process) [1]\nSubmit a Ticket For assistance troubleshooting an issue, or any inquiries, submit a ticket to our support center. [2]\nFeel free to email our support team for help: support@brilliantdirectories.com [3]",
+      "citations": [
+        {
+          "article": "5000649874",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+          "title": "Where To Get Help & Support"
+        },
+        {
+          "article": "12000048833",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048833-support-help",
+          "title": "Support & Help"
+        },
+        {
+          "article": "5000649876",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "title": "What The Brilliant Directories Support Team Can Help With"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Which issues does the support team cover?",
+      "expected": "5000649876",
+      "retrieved": [
+        "5000649876",
+        "12000048833",
+        "12000006845",
+        "5000649876",
+        "12000048833"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 1001
+        }
+      ],
+      "latency_ms": 2745.6,
+      "citation_check": true,
+      "answer": "The support team is always here to answer any HOW-TO type of questions and to help resolve any issues that may arise with the default settings & default functionality of the platform. [1]\nCommon Support Ticket Topics How to make changes to the text in certain areas of the website How to update the main menu of the website How to import member categories to the website How to setup membership plans on the website How to make design change of colors, buttons, backgrounds, etc... How to edit the SEO elements of specific pages How to edit and place [1]\nMany questions have already been asked by other users of the software, and their responses can be found instantly by searching for the question in the \" What Do You Need Help With ?\" box at the top of our Solution Center Homepage : Forum For all requests submitted to the Community Forum , as a ticket, or as an email, allow 1 - 2 business days for a response, depending on the complexity of the request: Marketplace When submitting a request to the Marketplace , allow 1 - 2 business days to receive a response, as it may take the 3rd party developers who are receiving the request [1]",
+      "citations": [
+        {
+          "article": "5000649876",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+          "title": "What The Brilliant Directories Support Team Can Help With"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "What do the different support ticket statuses mean?",
+      "expected": "5000649894",
+      "retrieved": [
+        "5000649894",
+        "12000107674",
+        "12000107674",
+        "12000107674",
+        "12000107674"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 968,
+          "quota": []
+        }
+      ],
+      "latency_ms": 2260.3,
+      "citation_check": true,
+      "answer": "Open Your ticket has been sent, and is currently being worked on. [1]\nIn Progress This status is placed on a ticket when the development team is working on the resolution to what was reported in the ticket. [1]\nResponded Our support team has replied with a resolution or follow up questions. [1]\nMark as Resolved Closes the ticket when the issue is taken care of. A confirmation asks Are you sure you want to close this ticket? , and confirming it sets the ticket to Closed [2]",
+      "citations": [
+        {
+          "article": "5000649894",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+          "title": "What Does Each Ticket Status Mean"
+        },
+        {
+          "article": "12000107674",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000107674-my-support-tickets",
+          "title": "My Support Tickets"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Can search suggest keywords as visitors type?",
+      "expected": "5000657865",
+      "retrieved": [
+        "5000657865",
+        "12000058863",
+        "12000073931",
+        "5000657865",
+        "12000004676"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 853,
+          "quota": []
+        }
+      ],
+      "latency_ms": 1010.3,
+      "citation_check": true,
+      "answer": "As a visitor types into a keyword search field, the website instantly shows suggested results: members, categories and posts that match what has been typed so far. [1]",
+      "citations": [
+        {
+          "article": "5000657865",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+          "title": "Predictive Keyword Search"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "Why is a member missing from my search results?",
+      "expected": "5000660016",
+      "retrieved": [
+        "5000660016",
+        "12000087573",
+        "5000660016",
+        "12000087485",
+        "12000108609"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 853,
+          "quota": []
+        }
+      ],
+      "latency_ms": 1670.0,
+      "citation_check": true,
+      "answer": "the member itself may not be active on the site or maybe in a membership plan that is not searchable [1]\nAnother possible setting that will have an effect on which members will display in search results would be the Require Complete Profiles setting. When this setting is enabled, certain members will be hidden from search results. [1]",
+      "citations": [
+        {
+          "article": "5000660016",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000660016-troubleshooting-member-search-result-issues-overview",
+          "title": "Troubleshooting: Member Search Result Issues Overview"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "text",
+      "question": "How does distance affect the order of results?",
+      "expected": "5000662041",
+      "retrieved": [
+        "5000662041",
+        "5000662041",
+        "5000662041",
+        "5000662041",
+        "5000662041"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 986,
+          "quota": []
+        }
+      ],
+      "latency_ms": 1683.3,
+      "citation_check": null,
+      "answer": "I don't have enough verified information to answer that.",
+      "citations": [],
+      "reason": "invalid_evidence"
+    },
+    {
+      "kind": "text",
+      "question": "How does HTTPS work for a directory domain?",
+      "expected": "5000665570",
+      "retrieved": [
+        "12000019271",
+        "12000090590",
+        "12000019271",
+        "12000019271",
+        "12000090590"
+      ],
+      "calls": [
+        {
+          "status": 200,
+          "tokens": 1081,
+          "quota": []
+        }
+      ],
+      "latency_ms": 1679.8,
+      "citation_check": null,
+      "answer": "I don't have enough verified information to answer that.",
+      "citations": [],
+      "reason": "invalid_evidence"
+    },
+    {
+      "kind": "text",
+      "question": "How can I manage the sidebars on my pages?",
+      "expected": "5000673365",
+      "retrieved": [
+        "12000018932",
+        "12000018932",
+        "12000002791",
+        "12000047136",
+        "12000103064"
+      ],
+      "calls": [
+        {
+          "status": 429,
+          "tokens": null,
+          "quota": [
+            "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+          ]
+        }
+      ],
+      "latency_ms": 304.4,
+      "citation_check": null,
+      "answer": "I don't have enough verified information to answer that.",
+      "citations": [],
+      "reason": "provider_or_retrieval_error"
+    }
+  ]
+}

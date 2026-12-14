@@ -1,0 +1,7 @@
+Consultant: Today we're scoping the Greenway Trades Association membership portal.
+Director: The goal is to help members keep their association profiles up to date and cut the load on our office.
+Director: Staff must bulk import our current member records from a CSV with roughly 1,800 rows.
+Director: Members need to sign in and update their contact details, but only staff can change their membership level.
+Director: Do not build a payment feature for this phase. We will keep handling payments offline.
+Director: The portal must be usable with a keyboard. We haven't decided what standard the release needs to meet.
+Director: We have about $18,000. We want a pilot in eight weeks, but the board has not confirmed who can sign off on it.

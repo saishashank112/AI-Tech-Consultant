@@ -1,0 +1,8 @@
+Consultant: Let's scope the Northline Tutoring directory.
+Owner: Our goal is to generate more enquiries for tutors without expanding our operations team.
+Owner: Visitors need to contact a tutor through a form, and our staff need to review submissions in an admin inbox.
+Owner: We need a custom integration that syncs opted-in enquiry records into our CRM once a day.
+Owner: Only authorized staff should see enquiry details, and we need an audit log of exports.
+Owner: Please leave real-time video lessons out of this release.
+Owner: The initial budget is $15,000 and we are aiming for a ten-week pilot.
+Owner: I don't know which CRM edition we have or who will supply API access. We need to be clear about consent and retention before anything is exported.

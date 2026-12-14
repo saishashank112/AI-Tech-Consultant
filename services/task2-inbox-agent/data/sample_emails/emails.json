@@ -1,0 +1,497 @@
+[
+  {
+    "id": "sample-1",
+    "from": "customer1@example.test",
+    "intent": "technical_support",
+    "handling": "knowledge",
+    "priority": "urgent",
+    "subject": "Directory outage",
+    "body": "Our public directory returns an error for every visitor. What should we check first?"
+  },
+  {
+    "id": "sample-2",
+    "from": "customer2@example.test",
+    "intent": "technical_support",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Search omits a listing",
+    "body": "A published plumber is missing from member search. Which visibility settings should I check?"
+  },
+  {
+    "id": "sample-3",
+    "from": "customer3@example.test",
+    "intent": "technical_support",
+    "handling": "knowledge",
+    "priority": "high",
+    "subject": "Payments missing",
+    "body": "Several completed payments do not appear on the admin dashboard."
+  },
+  {
+    "id": "sample-4",
+    "from": "customer4@example.test",
+    "intent": "technical_support",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "No newsletters delivered",
+    "body": "Members opted in but my campaign reports no recipients."
+  },
+  {
+    "id": "sample-5",
+    "from": "customer5@example.test",
+    "intent": "technical_support",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Sidebar missing on mobile",
+    "body": "The sidebar shows on desktop but disappears on phones."
+  },
+  {
+    "id": "sample-6",
+    "from": "customer6@example.test",
+    "intent": "configuration",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Mailbox setup",
+    "body": "Where do I create an email mailbox for my connected domain?"
+  },
+  {
+    "id": "sample-7",
+    "from": "customer7@example.test",
+    "intent": "configuration",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Import categories",
+    "body": "Can I upload three levels of categories from a CSV?"
+  },
+  {
+    "id": "sample-8",
+    "from": "customer8@example.test",
+    "intent": "configuration",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Override CSS",
+    "body": "Which admin setting applies my CSS changes to every page?"
+  },
+  {
+    "id": "sample-9",
+    "from": "customer9@example.test",
+    "intent": "configuration",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Social profile links",
+    "body": "Where do I add LinkedIn and Instagram links for the website itself?"
+  },
+  {
+    "id": "sample-10",
+    "from": "customer10@example.test",
+    "intent": "configuration",
+    "handling": "knowledge",
+    "priority": "normal",
+    "subject": "Predictive search",
+    "body": "Can directory search suggest categories as visitors type?"
+  },
+  {
+    "id": "sample-11",
+    "from": "customer11@example.test",
+    "intent": "refund",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Duplicate renewal refund",
+    "body": "Please refund one of two identical subscription renewals."
+  },
+  {
+    "id": "sample-12",
+    "from": "customer12@example.test",
+    "intent": "refund",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Refund still pending",
+    "body": "I was promised a refund last week and it has not arrived."
+  },
+  {
+    "id": "sample-13",
+    "from": "customer13@example.test",
+    "intent": "refund",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Refund a member sale",
+    "body": "A listing customer paid twice. Can support return the second payment?"
+  },
+  {
+    "id": "sample-14",
+    "from": "customer14@example.test",
+    "intent": "refund",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Annual renewal refund",
+    "body": "I missed the reminder and want my annual renewal refunded."
+  },
+  {
+    "id": "sample-15",
+    "from": "customer15@example.test",
+    "intent": "refund",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Unexpected charge",
+    "body": "I do not recognize this renewal and need the charge refunded."
+  },
+  {
+    "id": "sample-16",
+    "from": "customer16@example.test",
+    "intent": "cancellation",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Cancel my plan",
+    "body": "Please stop my subscription before next month."
+  },
+  {
+    "id": "sample-17",
+    "from": "customer17@example.test",
+    "intent": "cancellation",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Cancel staging site",
+    "body": "We are retiring our test directory. Please cancel only that subscription."
+  },
+  {
+    "id": "sample-18",
+    "from": "customer18@example.test",
+    "intent": "cancellation",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Renewal tomorrow",
+    "body": "My plan renews tomorrow. Stop it and confirm the end date."
+  },
+  {
+    "id": "sample-19",
+    "from": "customer19@example.test",
+    "intent": "cancellation",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "End recurring member plan",
+    "body": "Please cancel the subscription for a specific member."
+  },
+  {
+    "id": "sample-20",
+    "from": "customer20@example.test",
+    "intent": "cancellation",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Close the directory",
+    "body": "I am closing the business and want to end hosting."
+  },
+  {
+    "id": "sample-21",
+    "from": "customer21@example.test",
+    "intent": "complaint",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Poor support experience",
+    "body": "I have asked three times and nobody owns this issue. I want a manager to review it."
+  },
+  {
+    "id": "sample-22",
+    "from": "customer22@example.test",
+    "intent": "complaint",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Public listing dispute",
+    "body": "A directory listing misrepresents my business and I want to complain."
+  },
+  {
+    "id": "sample-23",
+    "from": "customer23@example.test",
+    "intent": "complaint",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Unexpected removal",
+    "body": "My listing was removed without explanation. This is unacceptable."
+  },
+  {
+    "id": "sample-24",
+    "from": "customer24@example.test",
+    "intent": "complaint",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Inappropriate messages",
+    "body": "We received offensive replies through our site. Please escalate this complaint."
+  },
+  {
+    "id": "sample-25",
+    "from": "customer25@example.test",
+    "intent": "complaint",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Accessibility complaint",
+    "body": "A customer reported discrimination by a listing owner. I need a human to investigate."
+  },
+  {
+    "id": "sample-26",
+    "from": "customer26@example.test",
+    "intent": "project",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Local vendor portal",
+    "body": "Can we discuss a new directory for community vendors?"
+  },
+  {
+    "id": "sample-27",
+    "from": "customer27@example.test",
+    "intent": "project",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Two-sided listing marketplace",
+    "body": "I need a proposal for a real estate listing site with paid leads."
+  },
+  {
+    "id": "sample-28",
+    "from": "customer28@example.test",
+    "intent": "project",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Association directory",
+    "body": "Our association is evaluating a new members portal. Can we schedule a discovery call?"
+  },
+  {
+    "id": "sample-29",
+    "from": "customer29@example.test",
+    "intent": "project",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Migration project",
+    "body": "Can your team move our old site and plan a new directory launch?"
+  },
+  {
+    "id": "sample-30",
+    "from": "customer30@example.test",
+    "intent": "project",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Regional franchise portal",
+    "body": "We need scoping for a portal with multiple locations."
+  },
+  {
+    "id": "sample-31",
+    "from": "customer31@example.test",
+    "intent": "pricing",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Annual pricing",
+    "body": "How much does an annual plan cost for our team?"
+  },
+  {
+    "id": "sample-32",
+    "from": "customer32@example.test",
+    "intent": "pricing",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Enterprise quote",
+    "body": "Do you offer volume pricing for ten sites?"
+  },
+  {
+    "id": "sample-33",
+    "from": "customer33@example.test",
+    "intent": "pricing",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Add-on cost",
+    "body": "What will it cost to add analytics to my current plan?"
+  },
+  {
+    "id": "sample-34",
+    "from": "customer34@example.test",
+    "intent": "pricing",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Migration fees",
+    "body": "Can you quote a fixed price for importing five thousand records?"
+  },
+  {
+    "id": "sample-35",
+    "from": "customer35@example.test",
+    "intent": "pricing",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Discount question",
+    "body": "Is there a nonprofit discount and what would the monthly price be?"
+  },
+  {
+    "id": "sample-36",
+    "from": "customer36@example.test",
+    "intent": "feature_request",
+    "handling": "acknowledge",
+    "priority": "low",
+    "subject": "Directory idea",
+    "body": "Please add saved searches."
+  },
+  {
+    "id": "sample-37",
+    "from": "customer37@example.test",
+    "intent": "feature_request",
+    "handling": "acknowledge",
+    "priority": "low",
+    "subject": "Feature idea",
+    "body": "Feature suggestion: dark mode."
+  },
+  {
+    "id": "sample-38",
+    "from": "customer38@example.test",
+    "intent": "feature_request",
+    "handling": "acknowledge",
+    "priority": "low",
+    "subject": "Member suggestion",
+    "body": "Please add calendar views."
+  },
+  {
+    "id": "sample-39",
+    "from": "customer39@example.test",
+    "intent": "feature_request",
+    "handling": "acknowledge",
+    "priority": "low",
+    "subject": "Admin suggestion",
+    "body": "Feature suggestion: bulk tagging."
+  },
+  {
+    "id": "sample-40",
+    "from": "customer40@example.test",
+    "intent": "feature_request",
+    "handling": "acknowledge",
+    "priority": "low",
+    "subject": "Search suggestion",
+    "body": "Please add map filters."
+  },
+  {
+    "id": "sample-41",
+    "from": "customer41@example.test",
+    "intent": "follow_up",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Any news?",
+    "body": "Checking in on the ticket I emailed about Friday."
+  },
+  {
+    "id": "sample-42",
+    "from": "customer42@example.test",
+    "intent": "follow_up",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Call recap",
+    "body": "Did the team see the requirements I sent after our call?"
+  },
+  {
+    "id": "sample-43",
+    "from": "customer43@example.test",
+    "intent": "follow_up",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Ticket follow-up",
+    "body": "Any update on support ticket 2189?"
+  },
+  {
+    "id": "sample-44",
+    "from": "customer44@example.test",
+    "intent": "follow_up",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Waiting for reply",
+    "body": "I added screenshots to yesterday's support request. Were they received?"
+  },
+  {
+    "id": "sample-45",
+    "from": "customer45@example.test",
+    "intent": "follow_up",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Checking in",
+    "body": "Could you tell me whether someone picked up my previous message?"
+  },
+  {
+    "id": "sample-46",
+    "from": "customer46@example.test",
+    "intent": "account",
+    "handling": "review",
+    "priority": "urgent",
+    "subject": "Admin access lost",
+    "body": "Our only admin cannot sign in and the launch is today."
+  },
+  {
+    "id": "sample-47",
+    "from": "customer47@example.test",
+    "intent": "account",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Change account owner",
+    "body": "Can you transfer ownership to another employee?"
+  },
+  {
+    "id": "sample-48",
+    "from": "customer48@example.test",
+    "intent": "account",
+    "handling": "review",
+    "priority": "urgent",
+    "subject": "Possible takeover",
+    "body": "Someone changed the sign-in email on our account without permission."
+  },
+  {
+    "id": "sample-49",
+    "from": "customer49@example.test",
+    "intent": "account",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Update billing contact",
+    "body": "Please change our billing contact to my colleague."
+  },
+  {
+    "id": "sample-50",
+    "from": "customer50@example.test",
+    "intent": "account",
+    "handling": "review",
+    "priority": "high",
+    "subject": "Restore admin role",
+    "body": "My permissions were removed and I need admin access restored."
+  },
+  {
+    "id": "sample-51",
+    "from": "customer51@example.test",
+    "intent": "unsupported",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Vendor identity",
+    "body": "Which real person shared our private export with another company?"
+  },
+  {
+    "id": "sample-52",
+    "from": "customer52@example.test",
+    "intent": "unsupported",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "CRM telemetry",
+    "body": "What is the exact CPU utilization in our third-party CRM right now?"
+  },
+  {
+    "id": "sample-53",
+    "from": "customer53@example.test",
+    "intent": "unsupported",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Competitor infrastructure",
+    "body": "What is the IP address of a competitor's private admin network?"
+  },
+  {
+    "id": "sample-54",
+    "from": "customer54@example.test",
+    "intent": "unsupported",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Internal approval",
+    "body": "Who signed off on our finance team's internal spreadsheet?"
+  },
+  {
+    "id": "sample-55",
+    "from": "customer55@example.test",
+    "intent": "unsupported",
+    "handling": "review",
+    "priority": "normal",
+    "subject": "Private metrics",
+    "body": "How many invoices did my unrelated accounting service process yesterday?"
+  }
+]
